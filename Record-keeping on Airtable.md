@@ -19,37 +19,22 @@ The main fields for each submission on Airtable are:
 * **Submitted**: This is the date *PTPBio* received the manuscript, in YYYY-MM-DD format.
 
 * **Status**: The manuscript's current review status, selected from a drop-down menu. The possible values are: 
-  - **received** (not yet decided whether it will go out for review),
-
-
-  - **asking** (reviewers are being recruited),
-  - **under review** (reviewers have all accepted),
-  - **deciding** (reviews have been returned and the editors need to decide),
-  - **editorial reject**,
-  - **reject after review**,
-  - **reject without prejudice** (the manuscript is not acceptable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic),
-  - **r&r** (the editors have invited the author to resubmit if specified revisions are made),
-  - **resubmitted** (a manuscript that was r&r or conditional accept has been received with changes),
-  - **conditional accept** (the editors have communicated *PTPBio* will accept the article if specific changes are made, typically without external review),
-  - **accept**,
-  - **withdrawn** (the author withdrew the submission), and 
-  - **frozen** (the editors paused or stopped the review process).
 
   | Value | Meaning |
   |-----------|-----------|
   | received     | not yet decided whether it will go out for review     |
   |  **asking** | reviewers are being recruited | 
-	|  **under review** | reviewers have all accepted | 
-	|  **deciding** | reviews have been returned and the editors need to decide | 
-	|  **editorial reject**,
-	|  **reject after review**,
-	|  **reject without prejudice** | the manuscript is not acceptable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic | 
-	|  **r&r** | the editors have invited the author to resubmit if specified revisions are made | 
-	|  **resubmitted** | a manuscript that was r&r or conditional accept has been received with changes | 
-	|  **conditional accept** | the editors have communicated *PTPBio* will accept the article if specific changes are made, typically without external review |
-	|  **accept**,
-	|  **withdrawn** | the author withdrew the submission | 
-	|  **frozen** | the editors paused or stopped the review process |
+  |  **under review** | reviewers have all accepted | 
+  |  **deciding** | reviews have been returned and the editors need to decide | 
+  |  **editorial reject**
+  |  **reject after review**
+  |  **reject without prejudice** | the manuscript is not acceptable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic | 
+  |  **r&r** | the editors have invited the author to resubmit if specified revisions are made | 
+  |  **resubmitted** | a manuscript that was r&r or conditional accept has been received with changes | 
+  |  **conditional accept** | the editors have communicated *PTPBio* will accept the article if specific changes are made, typically without external review |
+  |  **accept**
+  |  **withdrawn** | the author withdrew the submission | 
+  |  **frozen** | the editors paused or stopped the review process |
 
 
 * **Weeks**: This field, calculated from the Submitted date, displays how many weeks it has been since *PTPBio* received the manuscript. This serves mainly to offer this information at a glance, but on the main view of the Submissions base, the **active** submissions** are also sorted by this field, from most to fewest weeks since receipt. In other words, the oldest submissions are at the top of the page.
