@@ -1,0 +1,22 @@
+*PTPBio* uses a few different online tools in the editorial process. For security, they are not linked here; editors should email about access.
+
+## Airtable
+
+*PTPBio* stores records about the status of each submission in a "base" (database) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended).
+
+## Slack
+
+Editors discuss submissions and other journal business on the Slack platform. When a new submission is received, a new Slack channel is created using its label, and the assigning editor adds editors to it.
+
+## email 
+
+When an all-email workflow became unwieldy, the editors moved discussion to Slack. But we have a public email address, `editors` at the domain `ptpbio.org`, and the editors still normally use email to correspond with authors and reviewers. 
+
+## ptpbio-howto wiki on GitHub (You Are Here!)
+
+Instructions about editing and non-private information can be stored here. Editors may submit updates to it if they have a GitHub account, but it can be viewed without one.
+
+## GitHub more generally (https://github.com/ptpbio/)
+
+The scripts and templates used in the PTPBio production process are in private repositories which are, like this wiki, under `github.com/ptpbio/`. Also there is a private respository for each published article, containing the source files for typesetting it in LaTeX. (This set-up also allows any GitHub-savvy authors to optionally work with us on production directly through GitHub; we've tested this workflow, though we haven't yet used it regularly.)
+
