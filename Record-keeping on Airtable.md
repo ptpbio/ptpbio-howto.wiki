@@ -1,8 +1,8 @@
-The main fields on our private (editors-only)
+*PTPBio* stores records about the status of each submission in a private, editors-only "base" (database) called "Submissions" on the web-app Airtable. It works roughly like a shared spreadsheet, except that (a) each row is a record with a unique label, and (b) it's easy to link records to one another and to calculate using those links. For example, adding a reviewer to a submission record automatically adds that submission to the reviewer's record, and then when that review processes completes, the reviewer's record automatically imports the date that process completed.
 
-*PTPBio* stores records about the status of each submission in a "base" (database) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended).
+The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended).
 
-Airtable may be used in a browser or perhaps more conveniently as a local application ([download page](https://www.airtable.com/downloads)). It requires an internet connection.
+Airtable itself may be used in a browser or perhaps more conveniently as a local application ([download page](https://www.airtable.com/downloads)). It requires an internet connection.
 
 ## Submissions tab (main view)
 
