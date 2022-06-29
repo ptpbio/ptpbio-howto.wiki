@@ -1,4 +1,4 @@
-*PTPBio* uses a few different online tools in the editorial process. For security, they are not linked here; editors should email about access.
+*PTPBio* uses a few different online tools in the editorial process. For security, Airtable and Slack are not linked here; editors should email about access.
 
 ## Airtable
 
