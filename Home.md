@@ -1,1 +1,1 @@
-The ptpbio-howto wiki contains public-facing (non-private) information and instructions for PTPBio editors.
+This **ptpbio-howto** wiki hosts public-facing (non-private) instructions for PTPBio editors.
