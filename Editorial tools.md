@@ -10,7 +10,7 @@ Editors discuss submissions and other journal business on the Slack platform. Wh
 
 ## email 
 
-When an all-email workflow became unwieldy, the editors moved discussion to Slack. But the ediotrs have a public email address, `editors` at the domain `ptpbio.org`, and the editors still normally use email to correspond with authors and reviewers.
+When an all-email workflow became unwieldy, the editors moved discussion to Slack. But the editors have a public email address—`editors` at the domain `ptpbio.org`—and the editors still normally use email to correspond with authors and reviewers.
 
 ## GitHub ptpbio-howto wiki (You Are Here!)
 
