@@ -16,9 +16,9 @@ When the journal's past, all-email workflow became unwieldy, the editors moved d
 
 (*You are here!*) Instructions and other non-private information are housed here. Editors may submit updates to it if they have a GitHub account, but an account is not required for viewing.
 
-## GitHub more generally (https://github.com/ptpbio/)
+## GitHub more generally 
 
-The scripts and templates used in the PTPBio production process are in private repositories which are, like this wiki, under `github.com/ptpbio/`. Also there is a private respository for each published article, containing the source files for typesetting it in LaTeX. (This set-up also allows any GitHub-savvy authors to optionally work with us on production directly through GitHub; we've tested this workflow, though we haven't yet used it regularly.)
+The scripts and templates used in the PTPBio production process are in private repositories which are, like this wiki, under [`github.com/ptpbio/`](https://github.com/ptpbio/). Also there is a private respository for each published article, containing the source files for typesetting it in LaTeX. (This set-up also allows any GitHub-savvy authors to optionally work with us on production directly through GitHub; we've tested this workflow, though we haven't yet used it regularly.)
 
 ## Janeway
 
