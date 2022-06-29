@@ -2,7 +2,7 @@
 
 ## Airtable
 
-*PTPBio* stores records about the status of each submission in a "base" (database) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended).
+*PTPBio* stores records about the status of each submission in a "base" (database) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended). Further details about Airtable record-keeping are at [[Record-keeping on Airtable]].
 
 ## Slack
 
@@ -10,11 +10,11 @@ Editors discuss submissions and other journal business on the Slack platform. Wh
 
 ## email 
 
-When an all-email workflow became unwieldy, the editors moved discussion to Slack. But we have a public email address, `editors` at the domain `ptpbio.org`, and the editors still normally use email to correspond with authors and reviewers. 
+When an all-email workflow became unwieldy, the editors moved discussion to Slack. But the ediotrs have a public email address, `editors` at the domain `ptpbio.org`, and the editors still normally use email to correspond with authors and reviewers.
 
-## ptpbio-howto wiki on GitHub (You Are Here!)
+## GitHub ptpbio-howto wiki (You Are Here!)
 
-Instructions about editing and non-private information can be stored here. Editors may submit updates to it if they have a GitHub account, but it can be viewed without one.
+Instructions and other non-private information are housed here. Editors may submit updates to it if they have a GitHub account, but an account is not required for viewing.
 
 ## GitHub more generally (https://github.com/ptpbio/)
 
