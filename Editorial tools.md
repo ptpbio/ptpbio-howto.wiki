@@ -20,3 +20,6 @@ When the journal's past, all-email workflow became unwieldy, the editors moved d
 
 The scripts and templates used in the PTPBio production process are in private repositories which are, like this wiki, under `github.com/ptpbio/`. Also there is a private respository for each published article, containing the source files for typesetting it in LaTeX. (This set-up also allows any GitHub-savvy authors to optionally work with us on production directly through GitHub; we've tested this workflow, though we haven't yet used it regularly.)
 
+## Janeway
+
+*PTPBio*'s publisher, Michigan Publishing, moved all its journals, including this one, to a new online platform called Janeway in 2021–2022. The published aritcles are all there, but there are also some back-end tools. (We'll add to this section as it becomes clear what we're adopting there.)
