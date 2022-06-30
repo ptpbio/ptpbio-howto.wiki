@@ -11,7 +11,6 @@ Here are the steps in assisting on a manuscript:
 6. **Sometimes recruit reviewers.**  While the handling editor should by default contact and coordinate possible reviewers, potential reviewers may respond more positively (or respond in the first place!) to reviewers from within their academic communities. So, if a reviewer is an ecologist, and there's an ecologist assisting editor, it could be very helpful for that assisting editor to send at least an opening email to them. *PTPBio* asks reviewers if they would be able to complete reviews reasonably soon, preferably within four weeks, though that is negotiable.
 7. **Participate in the decision.** Work with the handling editor (and any other assisting editors) to decide what decision the journal should return to the author(s). The possible decision categories are:
 
-
     | Decision | Meaning |
     |-----------|-----------|
     |  **reject** | The manuscript is not publishable in *PTPBio*. |
