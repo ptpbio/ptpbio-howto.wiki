@@ -22,7 +22,7 @@ The main fields for each submission on Airtable are:
 
   | Value | Meaning |
   |-----------|-----------|
-  | received     | not yet decided whether it will go out for review     |
+  |  **received**     | not yet decided whether it will go out for review     |
   |  **asking** | reviewers are being recruited | 
   |  **under review** | reviewers have all accepted | 
   |  **deciding** | reviews have been returned and the editors need to decide | 
