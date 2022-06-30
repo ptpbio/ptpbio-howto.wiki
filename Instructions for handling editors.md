@@ -18,13 +18,15 @@ Here are the steps in handling a manuscript:
 9. (**Watch for author inquiries.**) 
 11. **Forward the reviews.** Forward to the Executive Editor emails with the reviews and any comments the reviewers have sent to editors. The Executive Editor will combine them, ensure anonymity, and prepare them for sending to the author(s).
 10. **Coordinate a decision.** Work with the assisting editor(s) to reach a decision. 
-      | Value | Meaning |
+
+        | Decision | Meaning |
 		|-----------|-----------|
 		|  **reject** | The manuscript is not publishable in *PTPBio*. |
 		|  **reject without prejudice** | The manuscript is not publishable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic. | 
 		|  **revise and resubmit** | The editors invite the author to resubmit the manuscript if specified revisions are made. Normally, if the revised manuscript is resubmitted, a new external review process will be intitiated. Sometimes the past reviewers are recruited, but not always. Sometimes only one external opinion is necessary. | 
 		|  **conditional accept** | *PTPBio* will accept the article if specific changes are made, typically without external review |
 		|  **accept** | Let's publish! |
+
 12. **(Convey the decision,) or hand it off.**
 13. **Record the decision and date.** The editor communicating the decision should, on the submission's Airtable record, change the Status field to reflect the decision and add the date the decision was communicated (in the forced YYYY-MM-DD format, or using the pop-up date-picker).
 

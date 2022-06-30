@@ -12,7 +12,7 @@ Here are the steps in assisting on a manuscript:
 7. **Participate in the decision.** Work with the handling editor (and any other assisting editors) to decide what decision the journal should return to the author(s). The possible decision categories are:
 
 
-  | Value | Meaning |
+  | Decision | Meaning |
   |-----------|-----------|
   |  **reject** | The manuscript is not publishable in *PTPBio*. |
   |  **reject without prejudice** | The manuscript is not publishable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic. | 
