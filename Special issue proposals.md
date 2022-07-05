@@ -1,4 +1,4 @@
-# Special Issue Proposals for *Philosophy, Theory, and Practice in Biology* --*DRAFT*--
+# Special Issue Proposals for *Philosophy, Theory, and Practice in Biology*
 
 Thank you for your interest in guest-editing a special issue for *PTPBio*. Guest-editors for *PTPBio* special issues recruit submissions on a unified theme and then manage a doubly-anonymous, external review process for those manuscripts. Normally, *PTPBio* uses two reviewers per manuscript. Guest-editors then send finalized, accepted  manuscripts to the *PTPBio* editors for production.
 
