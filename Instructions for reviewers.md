@@ -1,9 +1,9 @@
-PDFs of PTPBio's Instructions for Reviewers folow. This text is also available in [letter paper][Letter paper] and [A4 paper][A4 paper] formats.
+These instructions are also available as downloadable PDFs: [letter paper][Letter paper] and [A4 paper][A4 paper].
 
 [Letter paper]: https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-lp.pdf
 [A4 paper]: https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-A4.pdf
  
- # Instructions for *PTPBio* reviewers
+## Instructions for *PTPBio* reviewers
  
  Thank you for agreeing to review a manuscript for *Philosophy, Theory, and Practice in Biology*.
  
