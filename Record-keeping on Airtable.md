@@ -41,7 +41,7 @@ The main fields for each submission on Airtable are:
 
 * **Reviewers**: These are the names of reviewers who have agreed to review. Each name that appears here also appears on the list of reviewers under the Reviewers tab. To add a new reviewer, click on the cell, click on the cell and start typing a name or click the "+" button. If the reviewer is already on the list, select the name from the list, thereby linking the Submission to that reviewer. If the reviewer is not already on the list, click "+ Add new record," and add just the reviewer's name and the email address they use for correspondence with the journal. If it's useful, notes about the reviewer (rather than about a specific review process) may also be added here to the **Note** field.
 
-* **Notes**: This is editors managing a review process or recruiting reviewers can keep track of who has been asked to review, who has agreed, and any other notes, like if the first author is not the corresponding author. A useful, standard format to use for these notes is a comma separated list of names with the history and status in parentheses, like:
+* **Notes**: This field is where editors managing a review process or recruiting reviewers can keep track of who has been asked to review, who has agreed, and any other notes. A note might be made if the first author is not the corresponding author, for example. A useful, standard format to use for these notes is a comma separated list of names with the history and status in parentheses, like:
   
   > Jane Goodall (asked Jun 1, again Jun 8, no reply), David Attenborough (asked Jun 1, agreed Jun 2, completed Jul 27), Rachel Carson (asked Jun 7, agreed Jun 10 for Aug 1, nudged Aug 5, completed Aug 10)
 
