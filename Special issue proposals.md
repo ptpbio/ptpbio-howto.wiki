@@ -14,7 +14,7 @@ To propose a special issue, please send a brief proposal to editors@ptpbio.org o
 5. a list of any known actual or possible contributors, with affiliations, and perhaps titles, if known; and,
 6. whether any funding might be available, through a grant or project budget or sponsorship, for example, to support publishing the issue.*
 
-* note: *PTPBio* does not ask authors for money, and special issues do not necessarily need to be funded to be accepted. However, producing a special issue costs *PTPBio* some money. So, we ask guest-editors to consider whether any funding is available. And, depending on the projected size of the issue, funding may be considered in assessing the proposal. 
+(* note: *PTPBio* does not ask authors for money, and special issues do not necessarily need to be funded to be accepted. However, producing a special issue costs *PTPBio* some money. So, we ask guest-editors to consider whether any funding is available. And, depending on the projected size of the issue, funding may be considered in assessing the proposal.)
 
 ## Instructions for reviewers
 
