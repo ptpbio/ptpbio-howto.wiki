@@ -1,7 +1,7 @@
-PDFs of PTPBio's Instructions for Reviewers are also available in [letter paper][Letter paper] and [A4 paper][A4 paper] formats.
+PDFs of PTPBio's Instructions for Reviewers folow. This text is also available in [letter paper][Letter paper] and [A4 paper][A4 paper] formats.
 
-[Letter paper](https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-lp.pdf)
-[A4 paper](https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-A4.pdf)
+[Letter paper]: https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-lp.pdf
+[A4 paper]: https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-A4.pdf
  
  # Instructions for *PTPBio* reviewers
  
@@ -24,7 +24,7 @@ PDFs of PTPBio's Instructions for Reviewers are also available in [letter paper]
  
  If you have questions of any sort, please feel free to email us at [editors@ptpbio.org][email]. We very much appreciate your volunteering your time and expertise to the journal.
  
- – \emph{PTPBio} editors
+ – *PTPBio* editors
  
  
  [email]: mailto:editors@ptpbio.org
