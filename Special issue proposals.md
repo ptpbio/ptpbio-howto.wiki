@@ -12,9 +12,9 @@ To propose a special issue, please send a brief proposal to editors@ptpbio.org o
 4. if relevant, a note on how the issue came about — for example, through a workshop or symposium or working group, etc.;
 5. an estimate of a range for how many articles the issue might ultimately contain;
 5. a list of any known actual or possible contributors, with affiliations, and perhaps titles, if known; and,
-6. whether any funding might be available, through a grant or project budget or sponsorship, for example, to support publishing the issue.[^1]
+6. whether any funding might be available, through a grant or project budget or sponsorship, for example, to support publishing the issue.*
 
-[^1]: *PTPBio* does not ask authors for money, and special issues do not necessarily need to be funded to be accepted. However, producing a special issue costs *PTPBio* some money. So, we ask guest-editors to consider whether any funding is available. And, depending on the projected size of the issue, funding may be considered in assessing the proposal. 
+* note: *PTPBio* does not ask authors for money, and special issues do not necessarily need to be funded to be accepted. However, producing a special issue costs *PTPBio* some money. So, we ask guest-editors to consider whether any funding is available. And, depending on the projected size of the issue, funding may be considered in assessing the proposal. 
 
 ## Instructions for reviewers
 
@@ -32,10 +32,8 @@ At the end of the external review process, accepted manuscripts should be delive
 * ORCID identifiers for any authors who have them;
 * a copy of the journal’s publication agreement form filled in and signed by at least one author on behalf of all; 
 * reproduction permission, or license, or public-domain documentation for any images/figures used from other sources; 
-* in-text references accurately rendered in Chicago Manual of Style’s Author-Date citation style;[^2]
+* in-text references accurately rendered in Chicago Manual of Style’s Author-Date citation style (see [Chicago's cheatsheet](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html));
 * a Literature-cited list in Chicago Manual of Style’s Author-Date citation style,  **OR** a bibliographic file exported from your bibliographic software with all and only the included references, so we can produce the list automatically in LaTeX.
-
-[^2]: See <https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html>.
 
 ## Contacting the *PTPBio* editors
 
