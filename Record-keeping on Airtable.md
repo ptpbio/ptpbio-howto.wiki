@@ -37,7 +37,7 @@ The main fields for each submission on Airtable are:
   |  **frozen** | the editors paused or stopped the review process |
 
 
-* **Weeks**: This field, calculated from the Submitted date, displays how many weeks it has been since *PTPBio* received the manuscript. This serves mainly to offer this information at a glance, but on the main view of the Submissions base, the *active* submissions are also sorted by this field, from most to fewest weeks since receipt. In other words, the oldest submissions are at the top of the page.
+* **Weeks**: This field, calculated from the Submitted date, displays how many weeks it has been since *PTPBio* received the manuscript. This serves mainly to offer this information at a glance. But also, on the main view of the Submissions base, the *active* submissions are also sorted by this field, from most to fewest weeks since receipt. In other words, this field also helps sort the oldest submissions to the top of the page.
 
 * **Reviewers**: These are the names of reviewers who have agreed to review. Each name that appears here also appears on the list of reviewers under the Reviewers tab. To add a new reviewer, click on the cell and start typing a name, or click the "+" button. If the reviewer is already on the list, select the name from the list, thereby linking the Submission to that reviewer. If the reviewer is not already on the list, click "+ Add new record," and add just the reviewer's name and the email address they use for corresponding with the journal. If it's useful, notes about the reviewer (rather than about a specific review process) may also be added here to the **Note** field.
 
