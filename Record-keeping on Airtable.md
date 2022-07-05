@@ -8,7 +8,7 @@ Airtable itself may be used in a browser or perhaps more conveniently as a local
 
 The main fields for each submission on Airtable are:
 
-* **Label**: The Label is the unique identifier for each manuscript. It normally consists of the first author's last name, then a hyphen, then the first substantive word of the title, like "Darwin-Origin." The Label is also the name of the Slack channel for that submission. It is title-cased/capitalized everywhere except Slack, which forces lower-case. (Our scripts and automations depend on the label being consistent everywhere else.)
+* **Label**: The Label is the unique identifier for each manuscript. It normally consists of the first author's last name, then a hyphen, then the first substantive word of the title, like "Darwin-Origin." In cases where a resubmission initiating a new review process would have the same label, a number reflecting the round of resubmission is appended (like "Darwin-Origin2"). The Label is also the name of the Slack channel for that submission. It is title-cased/capitalized everywhere except Slack, which forces lower-case. (Our scripts and automations depend on the label being consistent everywhere else.)
 
 * **Author**: The Author field contains the full comma-separated author string, as it might appear at the top of the article.
 
