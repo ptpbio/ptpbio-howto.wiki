@@ -51,7 +51,7 @@ The main fields for each submission on Airtable are:
 
 * **Previously**: If there was a previous submission connected to this record, this contains a link to it. For example, for a revise and resubmit decision, we will often begin a new round of review, sometimes with different reviewers. Specifically, this field links to another submission record corresponding to the most recent previous version of a submission.
 
-* **Send to Slack**: This is a checkbox to be clicked only once a corresponding Slack channel has been created with the same name as the submission Label. It exists to launch an automation that sends a summary of information from this Airtable record to the Slack channel. Don't unclick it, please.
+* **Send to Slack**: This is a checkbox to be clicked only once a corresponding Slack channel has been created with the same name as the submission Label. It exists to launch an automation that sends a summary of information from this Airtable record to the Slack channel. Don't click or un-click it, please, unless creating a new channel.
 
 * **Decision date**: The Decision date is the date we communicated the decision to the author(s) in YYYY-MM-DD format.
 
