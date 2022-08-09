@@ -9,5 +9,5 @@ Colleagues invited to the Editorial Board are asked, as part of their membership
   
 Occasionally or rarely, in specific circumstances, they may also be asked to:  
   
-  * advise the editors when approached with high-level questions like journal operations, direction of the journal, relationship with the publisher, and similar;
+  * advise the editors when approached with high-level questions about topics like journal operations, the direction of the journal, relationship with its publisher, and similar;
   * (?) participate in a specific editorial decision, for example in a difficult case.
