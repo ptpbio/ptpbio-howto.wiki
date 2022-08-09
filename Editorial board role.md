@@ -1,8 +1,6 @@
-*PTPBio*'s Editorial Board includes accomplished scholars who agree to take an interest in the journal and advise the editors on an ad hoc basis.
-
 > *THIS PAGE IS CURRENTLY BEING DRAFTED AND IS SUBJECT TO CHANGE.*
 
-*PTPBio*'s Editorial Board is distinct from its set of editors, who [[are responsible|Editor responsibilities]] for running the journal and making editorial decisions. As part of membership on the board, they are asked to:
+*PTPBio*'s Editorial Board includes accomplished scholars who agree to take an interest in the journal and advise the editors on an ad hoc basis. The Board is distinct from *PTPBio*'s Editors, who [[are responsible|Editor responsibilities]] for running the journal and making editorial decisions. As part of membership on the board, colleagues are asked to:
 
   * informally, and as appropriate, promote the journal, especially to possible authors;
   * serve as external peer-reviewers on a regular basis.
