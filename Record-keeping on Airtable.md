@@ -16,7 +16,7 @@ The main fields for each submission on Airtable are:
 
 * **Manuscript**: The Manuscript field houses attachments, especially the submitted manuscript. The manuscript as it appears here should be (a) a PDF, that is (b) anonymized, such that it can shared with reviewers, (c) with the filename "Submission-<title part of the Label>.pdf" (like "Submission-Origin.pdf"). This field may also contain the other documents accompanying the submission, ideally as PDFs, like an author's replies to reviewers, referee reports from previous rounds of review at *PTPBio*, and supplementary appendices or data-sets.
 
-* **Submitted**: This is the date *PTPBio* received the manuscript, in YYYY-MM-DD format.
+* **Submitted**: This is the date *PTPBio* received the manuscript, in YYYY-MM-DD format. There's even a handy date-picker!
 
 * **Status**: The manuscript's current review status, selected from a drop-down menu. The possible values are: 
 
