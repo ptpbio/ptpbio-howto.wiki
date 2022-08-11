@@ -6,7 +6,7 @@ Because the journal's Executive Editor handles all the journal's correspondence 
 
 *PTPBio*'s Editors have valued consensus as a decision-making process, as opposed to hierarchical or vote-counting processes. Even when reaching consensus requires that someone compromise, we value deciding in a way that draws on the group's input and expertise and optimizes for assent.
 
-In the several years around PTPBio's relaunch, establishing consensus involved all available Editors contributing to every decision—including whether to review each manuscript, which external reviewers we might reach out to, whether to accept manuscripts after review, and how to develop general policy—by replying-all to full-group emails. This yielded idea high-quality process, but not one that can sustain the sort of submission rate the journal now has.
+In the several years around *PTPBio*'s relaunch, establishing consensus involved all available Editors contributing to every decision—including whether to review each manuscript, which external reviewers we might reach out to, whether to accept manuscripts after review, and how to develop general policy—by replying-all to full-group emails. This yielded idea high-quality process, but not one that can sustain the sort of submission rate the journal now has.
 
 We have therefore adopted a delegated-consensus model, where most decisions are delegated to subsets of Editors, with additional Editors pulled in only as challenging decisions demand. We reason that the more straightforward a decision is, the smaller the group it can be delegated to.
 

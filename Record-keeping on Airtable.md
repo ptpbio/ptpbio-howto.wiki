@@ -14,7 +14,7 @@ The main fields for each submission on Airtable are:
 
 * **Title**: This is the submission's full title, ideally title-cased, including any subtitle.
 
-* **Manuscript**: The Manuscript field houses attachments, especially the submitted manuscript. The manuscript as it appears here should be (a) a PDF, that is (b) anonymized, such that it can shared with reviewers, (c) with the filename "Submission-<title part of the Label>.pdf" (like "Submission-Origin.pdf"). This field may also contain the other documents accompanying the submission, ideally as PDFs, like an author's replies to reviewers, referee reports from previous rounds of review at PTPBio, and supplementary appendices or data-sets.
+* **Manuscript**: The Manuscript field houses attachments, especially the submitted manuscript. The manuscript as it appears here should be (a) a PDF, that is (b) anonymized, such that it can shared with reviewers, (c) with the filename "Submission-<title part of the Label>.pdf" (like "Submission-Origin.pdf"). This field may also contain the other documents accompanying the submission, ideally as PDFs, like an author's replies to reviewers, referee reports from previous rounds of review at *PTPBio*, and supplementary appendices or data-sets.
 
 * **Submitted**: This is the date *PTPBio* received the manuscript, in YYYY-MM-DD format.
 
@@ -77,7 +77,7 @@ By pulling information from the Submissions records themselves, this tab keeps t
 
 ## Book reviews tab 
 
-PTPBio keeps records for book reviews separate from regular submissions. This tab is structured a lot like the main Submissions tab. But it also contains:
+*PTPBio* keeps records for book reviews separate from regular submissions. This tab is structured a lot like the main Submissions tab. But it also contains:
 
 * **Agreed**: The date a reviewer agreed to write an essay book-review.
 
