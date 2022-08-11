@@ -2,7 +2,7 @@
 
 ## Airtable
 
-*PTPBio* stores records about the status of each submission in a private "base" (database) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended). Further details about Airtable record-keeping are at [[Record-keeping on Airtable]].
+*PTPBio* stores records about the status of each submission in a private database ("base" in their terminology) called "Submissions" on the web-app Airtable. The Airtable base should always present the most up-to-date information about a submission. So, editors should update it quickly when there's an update and only update it when the work is actually done (rather than intended). Further details about Airtable record-keeping are at [[Record-keeping on Airtable]].
 
 ## Slack
 
