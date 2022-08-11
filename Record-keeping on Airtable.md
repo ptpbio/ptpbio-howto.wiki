@@ -28,7 +28,7 @@ The main fields for each submission on Airtable are:
   |  **deciding** | reviews have been returned and the editors need to decide | 
   |  **editorial reject**
   |  **reject after review**
-  |  **reject without prejudice** | the manuscript is not acceptable, but the editors want to flag that that would be willing to consider a completely different manuscript from the author on the same topic | 
+  |  **reject without prejudice** | the manuscript is not acceptable, but the editors want to flag that the journal would be willing to consider a completely different manuscript from the author on the same topic | 
   |  **r&r** | the editors have invited the author to resubmit if specified revisions are made | 
   |  **resubmitted** | a manuscript that was r&r or conditional accept has been received with changes | 
   |  **conditional accept** | the editors have communicated *PTPBio* will accept the article if specific changes are made, typically without external review |
