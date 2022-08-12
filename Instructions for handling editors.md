@@ -21,7 +21,7 @@ Here are the steps in handling a manuscript:
 	|  **reject** | The manuscript is not publishable in *PTPBio*. |
 	|  **reject without prejudice** | The manuscript is not publishable, but the editors want to flag that they would be willing to consider a completely different manuscript from the author on the same topic. | 
 	|  **revise and resubmit** | The editors invite the author to resubmit the manuscript if specified revisions are made. Normally, if the revised manuscript is resubmitted, a new external review process will be intitiated. Sometimes the past reviewers are recruited, but not always. Sometimes only one external opinion is necessary.| 
-	|  **conditional accept** | *PTPBio* will accept the article if specific changes are made, typically without external review. |
+	|  **conditional accept** | *PTPBio* will accept the article if specific changes are made, typically without further external review. |
 	|  **accept** | Let's publish! |
 
 11. **Convey the decision.** Send the decision to the Executive editor with the reviews, as text or files. If by email, `first.last@ptpbio.org`.
