@@ -1,10 +1,10 @@
+```
+THIS PAGE IS CURRENTLY BEING DRAFTED.
+```
+
 The Executive Editor is responsible for everything that's not the responsibility of the other editors!
 
 For the time being, here are the responsibilities of the Executive Editor specifically to do with handling submissions with other editors:
-
-```
-THIS IS A STUB IN PROGRESS.
-```
 
 1. **Acknowledge receipt to author.**
 2. **Communicate initial disposition to author.**
