@@ -6,7 +6,7 @@ The journal is edited and produced by a team of academic philosophers and biolog
 
 For the purpose of considering submissions, the editors step into the roles of [[Handling Editor|instructions-for-handling-editors]] and [[Assisting Editor|instructions-for-assisting-editors]] on a submission-by-submission basis, based on expertise and availability. Each submission has a Handling Editor assigned to it, as well as at least one Assisting Editor.
 
-Working in the handling and assisting roles to move submissions through review processes is the main role of editors. Beyond that, editors have some [general responsibilities|editor-responsibilities].
+Working in the handling and assisting roles to move submissions through review processes is the main role of editors. Beyond that, editors have some [[general responsibilities|editor-responsibilities]].
 
 Among the Editors, there are two special roles:
 
