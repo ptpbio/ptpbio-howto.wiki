@@ -4,7 +4,7 @@
 
 In the order `[[nameofwikipage|Link Text]]`: 
 
-[[home|This doesn't work]]
+[[home|This doesn't work]] (This doesn't work.)
 
 ## Example with displayed Link Text first
 
