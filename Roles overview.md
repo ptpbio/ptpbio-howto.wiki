@@ -26,7 +26,7 @@ Though the journal (typically through the Executive Editor) works with various m
 
 ## Editorial Board
 
-The journal's Editorial Board members advise the journal on occasion, but do not directly participate in editing the journal or its submission. Editorial Board members are asked to support the journal in [[Editorial Board role|specific ways]].
+The journal's Editorial Board members advise the journal on occasion, but do not directly participate in editing the journal or its submission. Editorial Board members are asked to support the journal in [[specific ways|Editorial Board role]].
 
 
 
