@@ -10,11 +10,11 @@ Working in the handling and assisting roles to move submissions through review p
 
 Among the Editors, there are two special roles:
 
-### Executive Editor
+#### Executive Editor
 
 One of the editors (currently) serves as the Executive Editor. This role is coordinating the editors, screening new submissions, overseeing the submission process, looking out for the well-being of the journal more generally, corresponding with third parties, maintaining the journal's relationship with its publisher, managing the journal's finances, administering the services and tools the journal uses, and advancing new projects. The Executive Editor also currently edits each accepted article and produces the definitive, published PDF versions.
 
-### Assigning Editor 
+#### Assigning Editor 
 
 One of the editors (currently) serves as the Assigning Editor. The Assigning Editor, supported by the Executive Editor, recruits a Handling Editor and at least one Assigning Editor for each submission.
 
