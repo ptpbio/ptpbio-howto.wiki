@@ -12,11 +12,11 @@ Specific editors serve in two special roles:
 
 #### Executive Editor
 
-One of the editors (currently) serves as the [[Executive Editor|executive-editor-responsibilities]]. The Executive Editor is responsible for coordinating the editors, screening new submissions, overseeing the submission process, corresponding with third parties, maintaining the journal's relationship with its publisher, managing the journal's finances, administering the services and tools the journal uses, advancing new projects, and looking out for the well-being of the journal more generally.
+One of the editors (currently Charles Pence) serves as the [[Executive Editor]]. The Executive Editor is responsible for coordinating the editors, screening new submissions, overseeing the submission process, corresponding with third parties, maintaining the journal's relationship with its publisher, managing the journal's finances, administering the services and tools the journal uses, advancing new projects, and looking out for the well-being of the journal more generally.
 
 #### Production Editor
 
-The Production Editor is responsible for handling the copyediting of each accepted article and producing the definitive, published PDF versions.
+The Production Editor (currently Christopher Eliot) is responsible for handling the copyediting of each accepted article and producing the definitive, published PDF versions.
 
 ## Publisher
 

@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Roles]]
-  - [[Executive editor responsibilities]]
+  - [[Executive Editor]]
   - [[Editor responsibilities]]
     - [[Instructions for handling editors]]
     - [[Instructions for assisting editors]]
