@@ -4,7 +4,7 @@ The main role of *PTPBio* Editors is to contribute to the editorial process by a
 
 *PTPBio*'s Editors have valued consensus as a decision-making process, as opposed to hierarchical or vote-counting processes. Even when reaching consensus requires that someone compromise, we value deciding in a way that draws on the group's input and expertise and optimizes for assent. We have adopted a delegated-consensus model, where most decisions are delegated to a [[Handling Editor]] with the support of one or more [[Assisting Editor]]s. We reason that the more straightforward a decision is, the smaller the group it can be delegated to.
 
-So, specifically: Straightforward desk rejections may be made by the [[Executive Editor]]. Less straightforward cases will go out to at least one [[Handling Editor]] and one [[Assisting Editor]]. This same group makes most decisions on manuscripts after external review, bringing in additional editors just as needed. And matters of general policy, for example, are usually put out to the full team for anyone's input.
+So, specifically: Straightforward desk rejections may be made by the [[Executive Editor]]. Less straightforward cases will go out to at least one [[Handling Editor]] and one [[Assisting Editor]]. This same group of two makes most decisions on manuscripts after external review, bringing in additional editors just as needed. And matters of general policy, for example, are usually put out to the full team for anyone's input.
 
 ## Responsibilities of Editors
 
