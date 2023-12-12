@@ -29,4 +29,4 @@ At this point, advancing the article through the peer review process is the resp
 
 1. **Pursuing journal financing.** The Executive Editor has final responsibility for assuring that the journal is appropriately financed, via whatever sources we might wish to mobilize for such a purpose.
 
-2. **Editor and editorial board membership.** The Executive Editor also has the responsibility to maintain an active and sufficiently sizable group of editors to ensure the proper functioning of the journal. The same holds for the maintenance of the journal’s Editorial Board.
+2. **Editor and editorial board membership.** The Executive Editor also has the responsibility to maintain an active and sufficiently sizable group of editors to ensure the proper functioning of the journal. The same holds for the maintenance of the journal’s [[Editorial Board]].
