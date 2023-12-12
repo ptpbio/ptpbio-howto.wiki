@@ -1,5 +1,3 @@
-# Special Issue Proposals for *Philosophy, Theory, and Practice in Biology*
-
 Thank you for your interest in guest-editing a special issue for *PTPBio*. Guest-editors for *PTPBio* special issues recruit submissions on a unified theme and then manage a doubly-anonymous, external review process for those manuscripts. Normally, *PTPBio* uses two reviewers per manuscript. Guest-editors then send finalized, accepted  manuscripts to the *PTPBio* editors for production.
 
 ## Instructions for special issue proposals
@@ -18,7 +16,7 @@ To propose a special issue, please send a brief proposal to editors@ptpbio.org o
 
 ## Instructions for reviewers
 
-The one-page instructions for external reviewers for special issues is [here](https://resources.us-east-1.linodeobjects.com/PTPBio-review-instructions-special.pdf).
+Instructions for reviewers will be automatically generated when you invite reviewers on Janeway; if you would like to see what that message looks like, you can read it here at [[Instructions for Reviewers]].
 
 ## Requirements for accepted manuscripts
 
