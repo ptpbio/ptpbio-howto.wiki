@@ -6,6 +6,6 @@
   - [[Handling Editor]]
   - [[Assisting Editor]]
   - [[Production Editor]]
-  - [[Editorial board role]]
+  - [[Editorial Board]]
 - [[Instructions for reviewers]]
 - [[Special issue proposals]]
