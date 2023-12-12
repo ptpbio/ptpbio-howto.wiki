@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Roles|roles]]
+- [[Roles]]
   - [[Executive editor responsibilities]]
   - [[Editor responsibilities]]
     - [[Instructions for handling editors]]
