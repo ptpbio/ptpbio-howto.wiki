@@ -1,4 +1,4 @@
-Thank you for your interest in guest-editing a special issue for *PTPBio*. Guest-editors for *PTPBio* special issues recruit submissions on a unified theme and then manage a doubly-anonymous, external review process for those manuscripts. Normally, *PTPBio* uses two reviewers per manuscript. Guest-editors then send finalized, accepted  manuscripts to the *PTPBio* editors for production.
+Thank you for your interest in guest-editing a special issue for *PTPBio*. Guest-editors for *PTPBio* special issues recruit submissions on a unified theme and then manage a doubly-anonymous, external review process for those manuscripts. Normally, *PTPBio* uses two reviewers per manuscript. You will be invited as a guest editor on our editorial management system, Janeway, and we can walk you through how to handle the process from review to publication.
 
 ## Instructions for special issue proposals
 
@@ -20,7 +20,7 @@ Instructions for reviewers will be automatically generated when you invite revie
 
 ## Requirements for accepted manuscripts
 
-At the end of the external review process, accepted manuscripts should be delivered to the *PTPBio* editors. Each accepted article should include:
+At the end of the external review process, accepted manuscripts should be delivered to the *PTPBio* editors. Each accepted article will need to include:
 
 * a final, no longer anonymous manuscript, proofread for spelling and grammar, in a convertible format like Word (`.docx`), Markdown, or LaTeX (but not PDF);
 * a brief abstract;
@@ -28,8 +28,8 @@ At the end of the external review process, accepted manuscripts should be delive
 * affiliation information for each author (at least unit, institution, city/state, and country);
 * corresponding author's email address (or, optionally, more than one);
 * ORCID identifiers for any authors who have them;
-* a copy of the journal’s publication agreement form filled in and signed by at least one author on behalf of all; 
-* reproduction permission, or license, or public-domain documentation for any images/figures used from other sources; 
+* a copy of the journal’s publication agreement form filled in and signed by at least one author on behalf of all;
+* reproduction permission, or license, or public-domain documentation for any images/figures used from other sources;
 * in-text citations accurately rendered in *Chicago Manual of Style*’s Author-Date citation style (see [Chicago's cheatsheet](https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html));
 * a bibliographic file exported from your bibliographic software with all and only the included references, so we can produce the list automatically in BibLaTeX, **OR** a Literature-cited list conforming to *Chicago Manual of Style*’s Author-Date citation style.
 
