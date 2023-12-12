@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Editorial Policies]]
   - [[Editorial Tools]]
+  - [[Special Issues]]
 - [[Roles]]
   - [[Executive Editor]]
   - [[Handling Editor]]
@@ -8,4 +9,3 @@
   - [[Production Editor]]
   - [[Editorial Board]]
 - [[Instructions for Reviewers]]
-- [[Special issue proposals]]

@@ -24,7 +24,7 @@ The primary responsibilities of Editors are:
 
 ### Submissions
 
-Current Editors may not submit articles to the Journal. (Several Editors have published articles in the journal *before* later being recruited to serve as Editors—but never concurrently.) In special cases, and with the agreement of the other Editors, Editors may occasionally write or contribute to *non-research* pieces like, for example, an introduction to a [[topical special issue|Special issue proposals]].  This prohibition does not apply to members of the [[Editorial Board]]; as they do not contribute to editorial decisions, they are welcome and encouraged to submit articles.
+Current Editors may not submit articles to the Journal. (Several Editors have published articles in the journal *before* later being recruited to serve as Editors—but never concurrently.) In special cases, and with the agreement of the other Editors, Editors may occasionally write or contribute to *non-research* pieces like, for example, an introduction to a [[special issue|Special Issues]].  This prohibition does not apply to members of the [[Editorial Board]]; as they do not contribute to editorial decisions, they are welcome and encouraged to submit articles.
 
 ### Conflicts of interest
 
