@@ -8,7 +8,7 @@ The Handling Editor is assigned to the manuscript in Janeway when a submission a
 
 2. **Look at the manuscript.** To see the manuscript files, visit your Janeway dashboard, click “Review,” and click on the paper’s title. Click on “Logs, Documents, and More,” and then click “Document Management.” All of the uploaded files from the author of the paper should be visible – particularly, one with the “Label” of “Manuscript (without identifying information).”
 
-   **NOTE:** The author will have likely selected the default value for that “Label” field. However, they have access to change it if they wish, so **please verify that they did not place their name in the Label field.** The Label field *will* be visible to peer reviewers.
+   **NOTE:** The author will have likely selected the default value for that “Label” field. However, they have access to change it if they wish, so **please verify that they did not place their name in the Label field.** The Label field *will* be visible to peer reviewers. You cannot, unfortunately, edit that Label field at the present time. If you need to change it, download a copy of the file, upload it again with a new, anonymous label, then delete from the record the version with a non-anonymous label, so that we can ensure we don’t accidentally de-anonymize a paper.
    
    You can read through the manuscript by clicking the Download link in the table.
 
