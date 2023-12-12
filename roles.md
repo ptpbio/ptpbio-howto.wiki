@@ -1,3 +1,5 @@
+# Roles
+
 The journal distributes labor among the following roles:
 
 ## Editors
