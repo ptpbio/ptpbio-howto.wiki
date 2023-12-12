@@ -4,7 +4,7 @@ The journal distributes labor among the following roles:
 
 The journal is edited and produced by a team of academic philosophers and biologists serving as editors on a volunteer basis.
 
-For the purpose of considering submissions, the editors step into the roles of [[Handling Editor|instructions-for-handling-editors]] and [[Assisting Editor|instructions-for-assisting-editors]] on a submission-by-submission basis, based on expertise and availability. Each submission has a Handling Editor assigned to it, as well as at least one Assisting Editor. Additional editors may be called in as Assisting Editors to help with specific submissions whenever that's helpful.
+For the purpose of considering submissions, the editors step into the roles of [[Handling Editor]] and [[Assisting Editor]] on a submission-by-submission basis, based on expertise and availability. Each submission has a Handling Editor assigned to it, as well as at least one Assisting Editor. Additional editors may be called in as Assisting Editors to help with specific submissions whenever that's helpful.
 
 Working to move submissions through review processes, in the handling and assisting roles, is the main [[role of editors|editor-responsibilities]]. Beyond that, editors are asked to support the journal's work in some more general ways.
 

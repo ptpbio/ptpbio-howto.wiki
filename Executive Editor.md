@@ -1,8 +1,10 @@
-The Executive Editor is responsible for everything that happens in Janeway and Slack prior to the assignment of an initial [[Handling Editor]] and [[Assisting Editor]]. They also are responsible for administrative work on the journal, including interfacing with Michigan Publishing, fundraising, and so forth. Finally, it is the Executive Editor’s job to ensure an equitable balance of work between all of the working editors, as well as to manage when editors need to leave for vacations, personal reasons, etc.
-
 ## Submission Handling
 
+The Executive Editor is responsible for everything that happens in Janeway and Slack prior to the assignment of an initial [[Handling Editor]] and [[Assisting Editor]].
+
 1. **Initial editor assignment.** Articles arrive in Janeway in the “Unassigned” status. The Executive Editor’s first task is to determine whether or not the submitted manuscript should be handled further. If it is out of scope for our journal, the Executive Editor will desk-reject it immediately. If it is in-scope, then one editor will be selected as [[Handling Editor]], and they will be formally assigned as the article’s single editor in Janeway. The article is then advanced to the next stage by selecting “Move to Review.”
+
+   At this point, the paper will leave the “Unassigned” category and enter the “Review” category.
 
 2. **Create a Slack channel.** Every submission that is moved to review gets a Slack channel for discussion. The channel’s name is something easy to keep track of, usually the author’s last name and the first non-filler word of their paper title.
 
@@ -15,3 +17,16 @@ The Executive Editor is responsible for everything that happens in Janeway and S
 
 At this point, advancing the article through the peer review process is the responsibility of the [[Handling Editor]] for that paper.
 
+## Communication Duties
+
+1. **Editors email address.** The Executive Editor receives correspondence sent to the `editors` email address for the journal. This means that sometimes they will deal with correspondence with authors personally, or they may have to forward such correspondence on to whoever is serving as [[Handling Editor]] for a given paper.
+
+2. **Interfacing with Michigan Journals.** The publisher appreciates a single point of contact for each journal. This means that most of the communication with the University of Michigan Press will be the responsibility of the Executive Editor.
+
+3. **Ensuring balanced workloads.** It is also the Executive Editor’s responsibility to ensure that workload is balanced between all of the journal’s editors, including dealing with cases in which editors need to step away for personal reasons.
+
+## Structural Duties
+
+1. **Pursuing journal financing.** The Executive Editor has final responsibility for assuring that the journal is appropriately financed, via whatever sources we might wish to mobilize for such a purpose.
+
+2. **Editor and editorial board membership.** The Executive Editor also has the responsibility to maintain an active and sufficiently sizable group of editors to ensure the proper functioning of the journal. The same holds for the maintenance of the journal’s Editorial Board.
