@@ -26,7 +26,11 @@ The Handling Editor is assigned to the manuscript in Janeway when a submission a
 
    Janeway will also send out reminders, one a week before the due date of a given review, one on the due date, and one two weeks after the due date. There will be **no further** reminders sent, nor will the Handling Editor be copied on these reminders. So the Handling Editor also needs to make sure to keep track of whether the due dates for reviews are slipping too far into the past.
 
-8. **Make a decision.** In the Janeway interface, the Handling Editor can see the short-form decisions that each reviewer recommended, along with their comments both to the authors and to the editors, by clicking the “Make a Decision” link in the right column under “Actions.” Work with the [[Assisting Editor]] to digest those and come to a final decision, then send it along to the author.
+8. **Check and release the reviews.** When all of the reviews have been received, go into each one (by clicking “View” in the row next to the review information). Read over the review and make sure that it is reasonable, well argued, constructive, etc. If needed, you can edit the review yourself by clicking the “Edit” button below the review. Finally, toggle the switch labelled “Author can access this review” and then click “Save.” This is necessary for the author to be able to see their review comments in the feedback page that will be sent to them once the decision is made.
+
+   If the review is *entirely* off-the-mark, pejorative, etc., then you could instead choose simply to not release the review to the author at all. (Obviously, in this situation we almost certainly need to invite another reviewer.)
+
+9. **Make a decision.** In the Janeway interface, the Handling Editor can see the short-form decisions that each reviewer recommended, along with their comments both to the authors and to the editors, by clicking the “Make a Decision” link in the right column under “Actions.” Work with the [[Assisting Editor]] to digest those and come to a final decision, then send it along to the author.
 
    If the paper is rejected, Janeway will communicate this to the author and the record will disappear from your editorial dashboard.
 
