@@ -36,4 +36,4 @@ The Handling Editor is assigned to the manuscript in Janeway when a submission a
 
    If another round of review is required, the relevant e-mails will be sent out to the author, and the process will restart at Step 5 with the creation of a new round of review. (Create that new round by clicking “New Review Round” at the bottom right, then add the revised files to the newly created review round.)
 
-   If the paper is accepted, it will automatically advance into the Copyediting stage, where it will be taken over by the [[Production Editor]].
+   If the paper is accepted, it will automatically advance into the Copyediting stage, where it will be taken over by the [[Executive Editor]] and the [[Production Editor]]. **Note:** If the paper’s reviewers made the recomendation that a paper’s linguistic quality needs to be improved prior to publication, *inform the Executive Editor* at this stage, so that we can engage an extra round of copyediting.
