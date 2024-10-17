@@ -1,4 +1,4 @@
-Here are a number of things that have been important, largely surroundin
+Here are a number of things that have been important at the copyediting stage, largely surrounding citation practices.
 
 ## Parenthetical Citations
 
