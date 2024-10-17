@@ -20,9 +20,9 @@ To typeset an article, follow (more or less) the following procedure:
 
 3. **Convert the manuscript to Markdown.** In almost all cases – except, e.g., for LaTeX-submitted manuscripts with *lots* of complex mathematics – it is easier to convert the document to Markdown. This can be done with Pandoc. Run:
 
-```sh
-pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
-```
+   ```sh
+   pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
+   ```
 
    For LaTeX-format manuscripts, this is the time to take the `pandoc-template.tex` file that would normally be used by Pandoc and adapt the author’s own TeX file to that format. You can then do the following editing step in the TeX source.
 
