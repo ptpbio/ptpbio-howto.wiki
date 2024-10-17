@@ -94,9 +94,11 @@ Typesetting of our final journal article PDFs requires a fairly recent installat
 
    Create the directory `TEXMFHOME/tex/latex/ptpbio`. Copy into that directory the `ptpb.cls` and `ptpbio-logo.png` into that directory, which will make them available to your TeX system. **NOTE:** Don’t forget to occasionally go update these files!
 
-3. Install the PTPBio fonts – the Adobe Caslon Pro font series – in your system font directory. You can get these fonts from one of the other editors. Note that XeLaTeX uses the fonts that your system has installed in the normal way, not any kind of special TeX fonts, so the Caslon fonts do not need to be installed under `TEXMFHOME`.
+3. Install the PTPBio fonts in your system font directory. Note that XeLaTeX uses the fonts that your system has installed in the normal way, not any kind of special TeX fonts, so these fonts do not need to be installed under `TEXMFHOME`.
 
-   You also need to download and install a copy of the [Academicons font](https://jpswalsh.github.io/academicons/) if you don’t have it already.
+   - Adobe Caslon Pro (get these from one of the other editors)
+   - the `academicons.ttf` font from: https://jpswalsh.github.io/academicons/
+   - the `texgyrepagella-math.otf` font from: https://ctan.org/tex-archive/fonts/tex-gyre-math/opentype
 
 
 
