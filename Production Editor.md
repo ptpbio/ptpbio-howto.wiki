@@ -24,7 +24,12 @@ To typeset an article, follow (more or less) the following procedure:
 pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
 ```
 
-4. **Edit the Markdown.** This is a good time to nest the section headings, with Markdown headers like `#` and `##` (deleting section numbers since they will be auto-generated). As this is the simplest plain-text version we'll have, it's a good time to run regular-expression replacements on all or part of the document, like replacing hyphens between digits with en-dashes, and fixing any weird stuff.
+4. **Edit the Markdown.** Perform a set of standard editing steps on the Markdown file that results.
+
+   - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
+   - Figures, figure legends, and tables will almost certainly require some assorted and perhaps inventive editing.
+   - The section before the references should be called “Literature cited”.
+   - Other changes that are easily done via find-and-replace, like replacing “--” with “–”.
 
    It's also important here to ensure that bibliographies conform to house style. See below.
 
@@ -43,8 +48,10 @@ pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=n
 9. **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
 
 ```sh
-pandoc -f markdown -t docx final.md -o final.docx --standalone
+pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
 ```
+
+   A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include: (1) the footnote indicators for author affiliatons; (2) the list of keywords; (3) some extra text around the bibliography. Give it a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
 
 (FIXME: This needs manual verification that this produces decent/usable DOCX files; talk to Patrick about this.)
 
