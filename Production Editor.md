@@ -84,5 +84,7 @@ Typesetting of our final journal article PDFs requires a fairly recent installat
 
 3. Install the PTPBio fonts – the Adobe Caslon Pro font series – in your system font directory. You can get these fonts from one of the other editors. Note that XeLaTeX uses the fonts that your system has installed in the normal way, not any kind of special TeX fonts, so the Caslon fonts do not need to be installed under `TEXMFHOME`.
 
+   You also need to download and install a copy of the [Academicons font](https://jpswalsh.github.io/academicons/) if you don’t have it already.
+
 
 
