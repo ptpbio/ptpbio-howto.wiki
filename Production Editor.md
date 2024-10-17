@@ -33,12 +33,12 @@ pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
 
    It's also important here to ensure that bibliographies conform to house style. See below.
 
-5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
+5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
 
 6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
 
 ```sh
-pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=none --standalone --metadata-file=Darwin-Origin.yml --template=(path-to-ptpbio-template.tex)
+pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=none --standalone --metadata-file=metadata.yml --template=(path-to-ptpbio-template.tex)
 ```
 
 7. **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
