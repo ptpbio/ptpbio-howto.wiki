@@ -10,39 +10,41 @@ In general, the typesetting process involves:
 
 To typeset an article, follow (more or less) the following procedure:
 
-1. **Create a repository for the paper.** Each paper will need a Github repository. We traditionally name these based on the author’s last name and the first word of the title, `LastName-FirstWord` (e.g., `Darwin-Origin`). Note that, of course, these should be **private** repositories.
+1.  **Create a repository for the paper.** Each paper will need a Github repository. We traditionally name these based on the author’s last name and the first word of the title, `LastName-FirstWord` (e.g., `Darwin-Origin`). Note that, of course, these should be **private** repositories.
 
-   It is **very** important that the latest versions of **all** files be put into this repository, and that the repository be kept up to date. This will ensure that production could be handed off to someone else in the case of a personal emergency.
+    It is **very** important that the latest versions of **all** files be put into this repository, and that the repository be kept up to date. This will ensure that production could be handed off to someone else in the case of a personal emergency.
 
-2. **Fetch final paper files.** The paper in question should be present in Janeway, in the “Typesetting Plugin” phase of the system. You should also have already been assigned as typesetter for the paper. This should allow you to see whatever the final files are that were accepted at the end of the process by the [[Executive Editor]] (whether DOCX, TeX, or something else, and possibly including figure files or other supplementary info).
+2.  **Fetch final paper files.** The paper in question should be present in Janeway, in the “Typesetting Plugin” phase of the system. You should also have already been assigned as typesetter for the paper. This should allow you to see whatever the final files are that were accepted at the end of the process by the [[Executive Editor]] (whether DOCX, TeX, or something else, and possibly including figure files or other supplementary info).
 
-   It’s of course possible that something might be missing at this stage. If that’s the case, let the [[Executive Editor]] know ASAP; it’s their responsibility to chase down those files at this stage.
+    It’s of course possible that something might be missing at this stage. If that’s the case, let the [[Executive Editor]] know ASAP; it’s their responsibility to chase down those files at this stage.
 
-3. **Convert the manuscript to Markdown.** In almost all cases – except, e.g., for LaTeX-submitted manuscripts with *lots* of complex mathematics – it is easier to convert the document to Markdown. This can be done with Pandoc. Run:
+3.  **Convert the manuscript to Markdown.** In almost all cases – except, e.g., for LaTeX-submitted manuscripts with *lots* of complex mathematics – it is easier to convert the document to Markdown. This can be done with Pandoc. Run:
 
-        pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
+    ```sh
+    pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
+    ```
 
     For LaTeX-format manuscripts, this is the time to take the `pandoc-template.tex` file that would normally be used by Pandoc and adapt the author’s own TeX file to that format. You can then do the following editing step in the TeX source.
 
-4. **Edit the Markdown.** Perform a set of standard editing steps on the Markdown file that results.
+4.  **Edit the Markdown.** Perform a set of standard editing steps on the Markdown file that results.
 
-   - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
-   - Figures, figure legends, and tables will almost certainly require some assorted and perhaps inventive editing.
-   - The section before the references should be called “Literature cited”.
-   - Other changes that are easily done via find-and-replace are good to do now, like replacing hyphens with dashes between numbers.
+    - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
+    - Figures, figure legends, and tables will almost certainly require some assorted and perhaps inventive editing.
+    - The section before the references should be called “Literature cited”.
+    - Other changes that are easily done via find-and-replace are good to do now, like replacing hyphens with dashes between numbers.
 
-   It's also important here to ensure that bibliographies conform to house style. The [[Executive Editor]] should have largely done this already, but conversion steps might have introduced some errors. See the [[Copyediting]] document for more information about stylistic concerns.
+    It's also important here to ensure that bibliographies conform to house style. The [[Executive Editor]] should have largely done this already, but conversion steps might have introduced some errors. See the [[Copyediting]] document for more information about stylistic concerns.
 
-5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
+5.  **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
    
-   - **N.B.:** this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
-   - Dates (such as received, revised, and accepted) should be formatted like “8 November 2024.”
+    - **N.B.:** this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
+    - Dates (such as received, revised, and accepted) should be formatted like “8 November 2024.”
 
-6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
+6.  **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
 
-```sh
-pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=none --standalone --metadata-file=metadata.yml --template=(path-to-ptpbio-template.tex)
-```
+    ```sh
+    pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --standalone --metadata-file=metadata.yml --template=(path-to-ptpbio-template.tex)
+    ```
 
 7. **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
 
