@@ -17,11 +17,13 @@ The Executive Editor is responsible for everything that happens in Janeway and S
 
    At this point, advancing the article through the peer review process is the responsibility of the [[Handling Editor]] for that paper.
 
-4. **Treat accepted articles.** Once the article is accepted, it will arrive in the Copyediting stage. As a rule, we do not actually use this stage for copyediting papers; it is an extra back-and-forth of DOCX files with the authors that’s not standard for philosophy journals.
+4. **Edit accepted articles.** Once the article is accepted, it will arrive in the Copyediting stage. As a rule, we do not actually return copy-edits to the author at this stage; the papers are only returned to the author later at the proof phase.
 
-   There are two exceptions to this rule. First, *check the references list* and see if it is in reasonable, consistent Chicago reference style. (Rule of thumb: if it would take you more than 30 minutes or an hour to manually tweak/fix the bibliography, that’s too much time.) If it is not, use the Copyediting phase in Janeway to send the paper back to the authors, requesting that the reference list be cleaned up.
+   There are two exceptions to this rule. First, *check the references list* and see if it is in reasonable, consistent Chicago reference style. (Rule of thumb: if it would take you more than 30 minutes or an hour to manually tweak/fix the bibliography, that’s too much time.) If it is not, use the Copyediting phase in Janeway to send the paper back to the authors, requesting that the reference list be cleaned up. See the [[Copyediting]] page for more about house bibliography style, with some examples.
    
    Second, if reviewers for a paper argued that the paper’s linguistic quality needs to be improved before it could be published, the paper should remain in the Copyediting stage for this task. We can have a discussion among the editors about whether we should copyedit the paper ourselves, or engage someone externally who could make recommendations, then send those recommendations to the authors at this phase.
+   
+   If neither of these is the case (or after these checks are finished), it is the Executive Editor’s task (and not, notably, the job of the [[Production Editor]]) to perform basic copy-editing to the author’s manuscript file in order to bring it in line with house style. Edit the file, with a particular eye toward basic linguistic polish, typos, and anything else in the [[Copyediting]] document, and then upload it with a label indicating that it is the “Copyedited Version” or similar.
 
 5. **Start typesetting process.** When the source files have passed those two checks, advance the paper into the Typesetting phase. The Executive Editor should then “Claim” the paper by clicking on the appropriate button in the record for the paper in the Typesetting stage, then assign the [[Production Editor]] as the typesetter for the paper. This will give the [[Production Editor]] the ability to upload the final, typeset PDF files for each paper.
 

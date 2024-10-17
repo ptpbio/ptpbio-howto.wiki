@@ -8,4 +8,5 @@
   - [[Assisting Editor]]
   - [[Production Editor]]
   - [[Editorial Board]]
+- [[Copyediting]]
 - [[Instructions for Reviewers]]

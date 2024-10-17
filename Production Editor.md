@@ -31,16 +31,13 @@ pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
    - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
    - Figures, figure legends, and tables will almost certainly require some assorted and perhaps inventive editing.
    - The section before the references should be called “Literature cited”.
-   - Other changes that are easily done via find-and-replace, like replacing hyphens with dashes between numbers.
+   - Other changes that are easily done via find-and-replace are good to do now, like replacing hyphens with dashes between numbers.
 
-   It's also important here to ensure that bibliographies conform to house style. See below.
+   It's also important here to ensure that bibliographies conform to house style. The [[Executive Editor]] should have largely done this already, but conversion steps might have introduced some errors. See the [[Copyediting]] document for more information about stylistic concerns.
 
 5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
-
-   Note: this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
    
-   Notes about some particular fields:
-   
+   - **N.B.:** this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
    - Dates (such as received, revised, and accepted) should be formatted like “8 November 2024.”
 
 6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
@@ -59,9 +56,15 @@ pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=n
 pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
 ```
 
-   A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include: (1) the footnote indicators for author affiliatons; (2) the list of keywords; (3) some extra text around the bibliography. Give it a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
+   A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include:
+   
+   1. the footnote indicators for author affiliations
+   2. the list of keywords
+   3. extra text around the bibliography
+   
+   Give the DOCX a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
 
-(FIXME: This needs manual verification that this produces decent/usable DOCX files; talk to Patrick about this.)
+   (FIXME: This needs manual verification that this produces decent/usable DOCX files; CHP needs to talk to Patrick about this.)
 
 10. **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
 
@@ -69,39 +72,7 @@ pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
 
 11. **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
 
-## House Bibliography Style
-
-The PTPBio house bibliography style is *almost* Chicago author-date style, with a few tweaks:
-
-- There is no “p.” or “pp.” in the parenthetical citations – directly use (Darwin 1859, 25–29).
-- Do not use ampersands in parenthetical citations (Earl and Deem 2004).
-- Do not use months in journal article bibliography entries.
-- Do not use “Accessed” dates for anything that is not an online-only resource.
-- Do not use a horizontal rule or a series of dashes for repeated author names. Fully duplicate the author name every time it’s used.
-- Example bibliography entries:
-  - Journal Article:
-    
-    Peck, Steven L. 2004. “Simulation as Experiment: A Philosophical Reassessment for Biological Modeling.” *Trends in Ecology and Evolution* 19 (10): 530–534.
-  - Book:
-    
-    Sterelny, K., and P. E. Griffiths. 1999. *Sex and Death: An Introduction to Philosophy of Biology.* Chicago: University of Chicago Press.
-  - Book Chapter:
-    
-    Mitchell, Sandra. 2009. “Complexity and Explanation in the Social Sciences.” *In Philosophy of the Social Sciences: Philosophical Theory and Scientific Practice,* edited by Chrysostomos Mantzavinos, 130–145. Cambridge: Cambridge University Press.
-  - Online:
-    
-    Ereshefsky, Marc. 2016. “Species.” In *The Stanford Encyclopedia of Philosophy,* Summer 2016 Edition, edited by Edward N. Zalta. Accessed September 15, 2016. https://plato.stanford.edu/archives/sum2016/entries/species/.
-
-A few other notes about “gotchas” in Chicago references:
-
-- Only the first author name in the author list is inverted. The rest come in “First Last” order.
-- There is *always* an Oxford comma in the list of authors, just before “and”, even if there are only two authors.
-- In a parenthetical citation, references to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase.
-- The Chicago rules for printing number ranges are complex. If we just get close, that’s fine. But strictly speaking:
-  - Under 100, use all digits.
-  - If the first number is a multiple of 100, use all digits.
-  - If the first number ends in 01 to 09, use only the changed part.
-  - Otherwise, use two digits (or more, if needed).
+## Bibliography Generation
 
 ### BibTeX
 
