@@ -24,6 +24,8 @@ To typeset an article, follow (more or less) the following procedure:
 pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
 ```
 
+   For LaTeX-format manuscripts, this is the time to take the `pandoc-template.tex` file that would normally be used by Pandoc and adapt the author’s own TeX file to that format. You can then do the following editing step in the TeX source.
+
 4. **Edit the Markdown.** Perform a set of standard editing steps on the Markdown file that results.
 
    - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
@@ -34,6 +36,8 @@ pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
    It's also important here to ensure that bibliographies conform to house style. See below.
 
 5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
+
+   Note: this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
 
 6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
 
@@ -69,6 +73,7 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
 - Do not use ampersands in parenthetical citations (Earl and Deem 2004).
 - Do not use months in journal article bibliography entries.
 - Do not use “Accessed” dates for anything that is not an online-only resource.
+- Do not use a horizontal rule or a series of dashes for repeated author names. Fully duplicate the author name every time it’s used.
 - Example bibliography entries:
   - Journal Article:
     
@@ -83,7 +88,15 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
     
     Ereshefsky, Marc. 2016. “Species.” In *The Stanford Encyclopedia of Philosophy,* Summer 2016 Edition, edited by Edward N. Zalta. Accessed September 15, 2016. https://plato.stanford.edu/archives/sum2016/entries/species/.
 
-Note that there is also code in this repository for generating this house style using BibLaTeX. This is especially useful if we want to typeset a journal article directly from TeX source provided by the authors. You should be able to use the BibLaTeX style, `ptpbio-biblatex.tex`, to directly produce correct citations. If the author provided their bibliography in the classic BibTeX format instead, you can use the [convertbibliography](https://github.com/twsh/Convertbibliography) script to convert it to BibLaTeX.
+### BibTeX
+
+If the author provided their bibliography as a `.bbl` file, or if they directly pasted the `thebibliography` environment into their source TeX document, then you can adapt the classic LaTeX package `natbib` to produce our bibliography format with a few lines of code that are located in `snippets/natbib.tex` in the production repository.
+
+### BibLaTeX
+
+If you receive a `.bib` file and can regenerate the bibliography for the author, then there is a code snippet in the production repository (`snippets/biblatex.tex`) that can generate the house style using BibLaTeX (using `biblatex-chicago`). This is also available in the template by setting the `biblatex` YAML file variable (FIXME: this is currently untested, and I’m not sure how it works).
+
+If the author provided their bibliography in the classic BibTeX format instead of BibLaTeX, you can use the [convertbibliography](https://github.com/twsh/Convertbibliography) script to convert it.
 
 ## LaTeX Configuration
 
