@@ -29,7 +29,7 @@ pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
    - Section headings should be simple Markdown headers (like `#` and `##`), without section numbers (as Pandoc/TeX will automatically number sections).
    - Figures, figure legends, and tables will almost certainly require some assorted and perhaps inventive editing.
    - The section before the references should be called “Literature cited”.
-   - Other changes that are easily done via find-and-replace, like replacing “--” with “–”.
+   - Other changes that are easily done via find-and-replace, like replacing hyphens with dashes between numbers.
 
    It's also important here to ensure that bibliographies conform to house style. See below.
 
