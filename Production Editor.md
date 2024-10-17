@@ -40,13 +40,19 @@ pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=n
 
 8. **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval.
 
-9. **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX, using the Pandoc template included here:
+9. **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
 
 ```sh
-pandoc -f markdown -t docx final.md -o final.docx --standalone --template=(path-to-ptpbio-word-template.docx)
+pandoc -f markdown -t docx final.md -o final.docx --standalone
 ```
 
 (FIXME: This needs manual verification that this produces decent/usable DOCX files; talk to Patrick about this.)
+
+10. **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
+
+    The clean DOCX version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final DOCX Version for XML” and upload the DOCX as a “Manuscript File.”
+
+11. **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
 
 ## House Bibliography Style
 
