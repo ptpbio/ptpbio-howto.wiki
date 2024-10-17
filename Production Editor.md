@@ -46,25 +46,25 @@ To typeset an article, follow (more or less) the following procedure:
     pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --standalone --metadata-file=metadata.yml --template=(path-to-ptpbio-template.tex)
     ```
 
-7. **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
+7.  **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
 
-8. **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval.
+8.  **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval.
 
-9. **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
+9.  **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
 
-```sh
-pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
-```
+    ```sh
+    pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
+    ```
 
-   A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include:
+    A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include:
    
-   1. the footnote indicators for author affiliations
-   2. the list of keywords
-   3. extra text around the bibliography
+    1. the footnote indicators for author affiliations
+    2. the list of keywords
+    3. extra text around the bibliography
    
-   Give the DOCX a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
+    Give the DOCX a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
 
-   (FIXME: This needs manual verification that this produces decent/usable DOCX files; CHP needs to talk to Patrick about this.)
+    (**FIXME:** This needs manual verification that this produces decent/usable DOCX files; CHP needs to talk to Patrick about this.)
 
 10. **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
 
