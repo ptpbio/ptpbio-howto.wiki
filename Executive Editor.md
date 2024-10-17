@@ -19,17 +19,19 @@ The Executive Editor is responsible for everything that happens in Janeway and S
 
 4. **Treat accepted articles.** Once the article is accepted, it will arrive in the Copyediting stage. As a rule, we do not actually use this stage for copyediting papers; it is an extra back-and-forth of DOCX files with the authors that’s not standard for philosophy journals.
 
-   There are two exceptions to this rule. First, *check the references list* and see if it is in reasonable, consistent Chicago reference style. If it is not, use the Copyediting phase in Janeway to send the paper back to the authors, requesting that the reference list be cleaned up.
+   There are two exceptions to this rule. First, *check the references list* and see if it is in reasonable, consistent Chicago reference style. (Rule of thumb: if it would take you more than 30 minutes or an hour to manually tweak/fix the bibliography, that’s too much time.) If it is not, use the Copyediting phase in Janeway to send the paper back to the authors, requesting that the reference list be cleaned up.
    
    Second, if reviewers for a paper argued that the paper’s linguistic quality needs to be improved before it could be published, the paper should remain in the Copyediting stage for this task. We can have a discussion among the editors about whether we should copyedit the paper ourselves, or engage someone externally who could make recommendations, then send those recommendations to the authors at this phase.
 
 5. **Start typesetting process.** When the source files have passed those two checks, advance the paper into the Typesetting phase. The Executive Editor should then “Claim” the paper by clicking on the appropriate button in the record for the paper in the Typesetting stage, then assign the [[Production Editor]] as the typesetter for the paper. This will give the [[Production Editor]] the ability to upload the final, typeset PDF files for each paper.
 
-At the end of typesetting, make sure that: (1) the final typeset PDF is uploaded in the “Current typeset files” section, and (2) the final source DOCX is uploaded in the “Files for typesetting” section.
+   At this point, it is also the Executive Editor’s obligation to send a blank copy of our author publication agreement to the corresponding author, and have that document returned signed. The Executive Editor should keep an archive of all those files.
 
-6. **Edit metadata.** You *must* always edit the metadata at this step, to select the issue in which the article will appear, and to set the article number within the issue. (Note that if you are making a new issue, the only fields that need to be set are volume, number, and year.) Also make sure that the “Peer Reviewed” metadata item is correct.
+6. **End typesetting process.** At the end of typesetting, make sure that: (1) the final typeset PDF is uploaded in the “Current typeset files” section, and (2) the final source DOCX is uploaded in the “Files for typesetting” section.
 
-7. **Send notification onward to MPS.** Get in touch with the Michigan Publishing digital contact (currently Patrick Goussy), who will give you a spreadsheet to fill in with the metadata. This duplication is unfortunately essential for the XML-encoding work that MPS performs under contract. Fill in everything (making sure to get the Janeway IDs and to note the “typesetting” status of all of the papers in Janeway), and let him know – then things are out of our hands!
+7. **Edit metadata.** You *must* always edit the metadata at this step, to select the issue in which the article will appear, and to set the article number within the issue. (Note that if you are making a new issue, the only fields that need to be set are volume, number, and year.) Also make sure that the “Peer Reviewed” metadata item is correct.
+
+8. **Send notification onward to MPS.** Get in touch with the Michigan Publishing digital contact (currently Patrick Goussy), who will give you a spreadsheet to fill in with the metadata. This duplication is unfortunately essential for the XML-encoding work that MPS performs under contract. Fill in everything (making sure to get the Janeway IDs and to note the “typesetting” status of all of the papers in Janeway), and let him know – then things are out of our hands!
 
 ## Communication Duties
 

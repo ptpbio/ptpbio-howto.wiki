@@ -1,1 +1,88 @@
-(to write)
+In general, the typesetting process involves:
+
+1. Taking the author’s original documents, regardless of their format, and converting them into a Markdown manuscript.
+
+2. Creating a metadata file that describes the authors, keywords, title, etc., in a way that will be readable by Pandoc.
+
+3. Generating a publishable PDF version of the article, as well as a DOCX version that we submit to Michigan Press for conversion into XML.
+
+## The Process
+
+To typeset an article, follow (more or less) the following procedure:
+
+1. **Create a repository for the paper.** Each paper will need a Github repository. We traditionally name these based on the author’s last name and the first word of the title, `LastName-FirstWord` (e.g., `Darwin-Origin`). Note that, of course, these should be **private** repositories.
+
+   It is **very** important that the latest versions of **all** files be put into this repository, and that the repository be kept up to date. This will ensure that production could be handed off to someone else in the case of a personal emergency.
+
+2. **Fetch final paper files.** The paper in question should be present in Janeway, in the “Typesetting Plugin” phase of the system. You should also have already been assigned as typesetter for the paper. This should allow you to see whatever the final files are that were accepted at the end of the process by the [[Executive Editor]] (whether DOCX, TeX, or something else, and possibly including figure files or other supplementary info).
+
+   It’s of course possible that something might be missing at this stage. If that’s the case, let the [[Executive Editor]] know ASAP; it’s their responsibility to chase down those files at this stage.
+
+3. **Convert the manuscript to Markdown.** In almost all cases – except, e.g., for LaTeX-submitted manuscripts with *lots* of complex mathematics – it is easier to convert the document to Markdown. This can be done with Pandoc. Run:
+
+```sh
+pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
+```
+
+4. **Edit the Markdown.** This is a good time to nest the section headings, with Markdown headers like `#` and `##` (deleting section numbers since they will be auto-generated). As this is the simplest plain-text version we'll have, it's a good time to run regular-expression replacements on all or part of the document, like replacing hyphens between digits with en-dashes, and fixing any weird stuff.
+
+   It's also important here to ensure that bibliographies conform to house style. See below.
+
+5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
+
+6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
+
+```sh
+pandoc -f markdown -t latex author-submitted.md -o author-submitted.tex --wrap=none --standalone --metadata-file=Darwin-Origin.yml --template=(path-to-ptpbio-template.tex)
+```
+
+7. **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
+
+8. **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval.
+
+9. **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX, using the Pandoc template included here:
+
+```sh
+pandoc -f markdown -t docx final.md -o final.docx --standalone --template=(path-to-ptpbio-word-template.docx)
+```
+
+(FIXME: This needs manual verification that this produces decent/usable DOCX files; talk to Patrick about this.)
+
+## House Bibliography Style
+
+The PTPBio house bibliography style is *almost* Chicago author-date style, with a few tweaks:
+
+- There is no “p.” or “pp.” in the parenthetical citations – directly use (Darwin 1859, 25–29).
+- Do not use ampersands in parenthetical citations (Earl and Deem 2004).
+- Do not use months in journal article bibliography entries.
+- Do not use “Accessed” dates for anything that is not an online-only resource.
+- Example bibliography entries:
+  - Journal Article:
+    
+    Peck, Steven L. 2004. “Simulation as Experiment: A Philosophical Reassessment for Biological Modeling.” *Trends in Ecology and Evolution* 19 (10): 530–534.
+  - Book:
+    
+    Sterelny, K., and P. E. Griffiths. 1999. *Sex and Death: An Introduction to Philosophy of Biology.* Chicago: University of Chicago Press.
+  - Book Chapter:
+    
+    Mitchell, Sandra. 2009. “Complexity and Explanation in the Social Sciences.” *In Philosophy of the Social Sciences: Philosophical Theory and Scientific Practice,* edited by Chrysostomos Mantzavinos, 130–145. Cambridge: Cambridge University Press.
+  - Online:
+    
+    Ereshefsky, Marc. 2016. “Species.” In *The Stanford Encyclopedia of Philosophy,* Summer 2016 Edition, edited by Edward N. Zalta. Accessed September 15, 2016. https://plato.stanford.edu/archives/sum2016/entries/species/.
+
+Note that there is also code in this repository for generating this house style using BibLaTeX. This is especially useful if we want to typeset a journal article directly from TeX source provided by the authors. You should be able to use the BibLaTeX style, `ptpbio-biblatex.tex`, to directly produce correct citations. If the author provided their bibliography in the classic BibTeX format instead, you can use the [convertbibliography](https://github.com/twsh/Convertbibliography) script to convert it to BibLaTeX.
+
+## LaTeX Configuration
+
+Typesetting of our final journal article PDFs requires a fairly recent installation of LaTeX (which includes, at least, BibLaTeX and XeLaTeX). You will also need to configure your LaTeX environment with the custom PTPBio article class. For this, you’ll need to do the following (once):
+
+1. Go clone a copy of the [PTPBio production repository.](https://github.com/ptpbio/ptpbio-production) This repo includes our custom LaTeX classes that we use for the journal.
+
+2. Install those files into your LaTeX tree. You will need to create a `texmf` directory (the directory which contains custom TeX files), at the location that is appropriate for your platform. (On Linux, this is often `~/texmf` or `~/.texmf`; on Mac OS X, this is often `~/Library/texmf`.) This is called, in TeX speak, `TEXMFHOME`.
+
+   Create the directory `TEXMFHOME/tex/latex/ptpbio`. Copy into that directory the `ptpb.cls` and `ptpbio-logo.png` into that directory, which will make them available to your TeX system. **NOTE:** Don’t forget to occasionally go update these files!
+
+3. Install the PTPBio fonts – the Adobe Caslon Pro font series – in your system font directory. You can get these fonts from one of the other editors. Note that XeLaTeX uses the fonts that your system has installed in the normal way, not any kind of special TeX fonts, so the Caslon fonts do not need to be installed under `TEXMFHOME`.
+
+
+
