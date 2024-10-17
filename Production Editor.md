@@ -38,6 +38,10 @@ pandoc "Manuscript Final Revised Final.docx" -o author-submitted.md
 5. **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
 
    Note: this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
+   
+   Notes about some particular fields:
+   
+   - Dates (such as received, revised, and accepted) should be formatted like “8 November 2024.”
 
 6. **Build a TeX version.** You should now be able to build a TeX version of the document by calling Pandoc, passing in the path to the `ptpbio-template` file in the `ptpbio-production` repository:
 
@@ -87,6 +91,17 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
   - Online:
     
     Ereshefsky, Marc. 2016. “Species.” In *The Stanford Encyclopedia of Philosophy,* Summer 2016 Edition, edited by Edward N. Zalta. Accessed September 15, 2016. https://plato.stanford.edu/archives/sum2016/entries/species/.
+
+A few other notes about “gotchas” in Chicago references:
+
+- Only the first author name in the author list is inverted. The rest come in “First Last” order.
+- There is *always* an Oxford comma in the list of authors, just before “and”, even if there are only two authors.
+- In a parenthetical citation, references to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase.
+- The Chicago rules for printing number ranges are complex. If we just get close, that’s fine. But strictly speaking:
+  - Under 100, use all digits.
+  - If the first number is a multiple of 100, use all digits.
+  - If the first number ends in 01 to 09, use only the changed part.
+  - Otherwise, use two digits (or more, if needed).
 
 ### BibTeX
 
