@@ -25,7 +25,11 @@ The Executive Editor is responsible for everything that happens in Janeway and S
 
 5. **Start typesetting process.** When the source files have passed those two checks, advance the paper into the Typesetting phase. The Executive Editor should then “Claim” the paper by clicking on the appropriate button in the record for the paper in the Typesetting stage, then assign the [[Production Editor]] as the typesetter for the paper. This will give the [[Production Editor]] the ability to upload the final, typeset PDF files for each paper.
 
-6. **Move to pre-production.** Finally, with the final typeset files available, click on “Complete Typesetting” on the right, which will move the paper into the Prepublication phase.
+At the end of typesetting, make sure that: (1) the final typeset PDF is uploaded in the “Current typeset files” section, and (2) the final source DOCX is uploaded in the “Files for typesetting” section.
+
+6. **Edit metadata.** You *must* always edit the metadata at this step, to select the issue in which the article will appear, and to set the article number within the issue. (Note that if you are making a new issue, the only fields that need to be set are volume, number, and year.) Also make sure that the “Peer Reviewed” metadata item is correct.
+
+7. **Send notification onward to MPS.** Get in touch with the Michigan Publishing digital contact (currently Patrick Goussy), who will give you a spreadsheet to fill in with the metadata. This duplication is unfortunately essential for the XML-encoding work that MPS performs under contract. Fill in everything (making sure to get the Janeway IDs and to note the “typesetting” status of all of the papers in Janeway), and let him know – then things are out of our hands!
 
 ## Communication Duties
 
