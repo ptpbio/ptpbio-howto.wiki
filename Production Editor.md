@@ -35,7 +35,7 @@ To typeset an article, follow (more or less) the following procedure:
 
     It's also important here to ensure that bibliographies conform to house style. The [[Executive Editor]] should have largely done this already, but conversion steps might have introduced some errors. See the [[Copyediting]] document for more information about stylistic concerns.
 
-5.  **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `ywr.sh` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
+5.  **Build the metadata file.** There is a script in the `ptpbio-production` repository that can generate a basic version of the YAML file (called `metadata.yml`) that we need to provide all of the paper’s metadata. Run `create-metadata` in the repository directory, follow the prompts, and then edit the file that results to make sure everything looks right.
    
     - **N.B.:** this metadata file is only used for Markdown-format source documents; if you have a LaTeX-format manuscript, you can skip this step.
     - Dates (such as received, revised, and accepted) should be formatted like “8 November 2024.”

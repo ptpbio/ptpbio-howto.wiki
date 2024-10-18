@@ -10,6 +10,17 @@ Here are a number of things that have been important at the copyediting stage, l
   - If the first number is a multiple of 100, use all digits.
   - If the first number ends in 01 to 09, use only the changed part.
   - Otherwise, use two digits (or more, if needed).
+- Authors sometimes try to write sentences like:
+
+  > As is discussed in (Darwin, 1859), species evolve.
+  
+  These kinds of uses of a parenthetical citation as a sort of noun or abbreviation referring to a work should be reformulated. For instance,
+  
+  > As is discussed by Darwin (1859), species evolve.
+  
+  or
+  
+  > As is discussed in the *Origin of Species* (Darwin 1859), species evolve.
 
 ## Bibliography
 
