@@ -50,7 +50,9 @@ To typeset an article, follow (more or less) the following procedure:
 
 7.  **Make a proofs version.** Copy the initial TeX file to `proofs.tex`. Add the class option `proofs` to the `ptpb` document class (`\documentclass[proofs]{ptpbio}`). If you had any questions for the authors while editing, make sure to prepare them to be sent to the author.
 
-8.  **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval.
+8.  **Send proofs for approval.** Send the proofs, along with any questions to the authors, for final approval. The best way to do this is in Janeway itself, so that the sending of the e-mail will appear in the document log. Visit Janeway, click on “Logs, Documents and More” at the top right, and then click “Archive Page.” Under “Correspondence Author” right at the top of this page, you will see the name of the corresponding author, and then a small envelope icon. Clicking on the envelope icon will pop up a window that allows you to compose a mail to the author and attach the proofs.
+
+    Note that when the authors return their comments on the proofs, if there have been changes to the abstract, these changes need to be incorporated in Janeway! Go to the Janeway page for the paper, click “Logs, Documents and More” in the top right, and then click “Edit Metadata” to change the abstract.
 
 9.  **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
 
@@ -71,6 +73,8 @@ To typeset an article, follow (more or less) the following procedure:
 10. **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
 
     The clean DOCX version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final DOCX Version for XML” and upload the DOCX as a “Manuscript File.”
+
+    All source figure files should also be uploaded under the “Files for Typesetting” section. Make sure they are labeled something like “Figure N (final)” or similar, so that the press will be able to see them.
 
 11. **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
 
