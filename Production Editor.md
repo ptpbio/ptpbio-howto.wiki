@@ -72,7 +72,9 @@ To typeset an article, follow (more or less) the following procedure:
 
     The clean DOCX version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final DOCX Version for XML” and upload the DOCX as a “Manuscript File.”
 
-11. **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
+11. **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
+
+12. **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
 
 ## Bibliography Generation
 

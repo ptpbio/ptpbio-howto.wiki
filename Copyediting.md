@@ -1,5 +1,21 @@
 Here are a number of things that have been important at the copyediting stage, largely surrounding citation practices.
 
+## Text Style
+
+- Use a spaced en dash (“ – ”) rather than an em dash (“—”).
+- Use spaces on either side of ellipses (“ … ”). In TeX, to ensure that these do not line-break incorrectly, format as `text~\dots\ more text`. Do not use brackets around ellipses unless the author had an express intent to show that *a lot* of text has been skipped.
+- Always include an Oxford comma in lists.
+- Commas and periods should be inside quotation marks, unless it is *very* clear that the author is trying to make a distinction between “quoting a section of text” and “quotes to indicate reference to a term” (as is especially common in some parts of analytic philosophy).
+- In accordance with US English style, double quotation marks are primary; avoid single quotation marks except in cases of nested quotes, or if the author is using them stylistically to indicate reference to a term (again, as one sometimes finds in analytic philosophical works).
+- Following Chicago style, do not use periods in upper-case abreviations (“US”, “NASA”), but do use periods if the abbreviation ends in a lowercase letter (“a.m.”, “Dr.”). There are exceptions to the latter rule, especially for units of measure where periods are never used (“kg”, “mph”).
+- Cardinal directions are capitalized when they refer to regions (“West Texas”, “South China”), but not when they are just used as directions (“north of Mexico”) or adjectives (“southern Europe”), with the exception of Southern California.
+
+### Undefined Behavior
+
+We do *not* have a strict policy about the following points; follow the author’s style:
+
+- The use (or not) of italics for emphasis
+
 ## Parenthetical Citations
 
 - There is no “p.” or “pp.” in parenthetical citations – directly use (Darwin 1859, 25–29).
@@ -55,10 +71,3 @@ A few further notes about the bibliography list:
 - Online:
     
   Ereshefsky, Marc. 2016. “Species.” In *The Stanford Encyclopedia of Philosophy,* Summer 2016 Edition, edited by Edward N. Zalta. Accessed September 15, 2016. https://plato.stanford.edu/archives/sum2016/entries/species/.
-
-## Undefined Behavior
-
-We do *not* have a strict policy about:
-
-- the use of en dashes versus em dashes as a way to set off a parenthetical; use what the author prefers
-- the use (or not) of italics for emphasis
