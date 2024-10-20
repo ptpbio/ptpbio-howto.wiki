@@ -5,6 +5,7 @@ Here are a number of things that have been important at the copyediting stage, l
 - There is no “p.” or “pp.” in parenthetical citations – directly use (Darwin 1859, 25–29).
 - Do not use ampersands in parenthetical citations (Earl and Deem 2004).
 - References to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase.
+- Note that “et al.” is spelled with a period, as “alia” is abbreviated.
 - The Chicago rules for printing number ranges are complex. If we just get close, that’s fine. But strictly speaking:
   - Under 100, use all digits.
   - If the first number is a multiple of 100, use all digits.
@@ -32,6 +33,10 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
 - Only the first author name in the author list is inverted. The rest come in “First Last” order.
 - There is *always* an Oxford comma in the list of authors, just before “and”, even if there are only two authors.
 - (See also the page-range rules above.)
+
+A few further notes about the bibliography list:
+
+- Entries by the same author should be sorted from earliest to most recent.
 
 ### Example Entries
 

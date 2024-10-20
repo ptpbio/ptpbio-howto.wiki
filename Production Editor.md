@@ -14,6 +14,8 @@ To typeset an article, follow (more or less) the following procedure:
 
     It is **very** important that the latest versions of **all** files be put into this repository, and that the repository be kept up to date. This will ensure that production could be handed off to someone else in the case of a personal emergency.
 
+    We have a repository template that can be used to save time and effort here. Visit <https://github.com/ptpbio/production-repo-template>, and click on the “Use this template” button in the top right. Select “Create a new repository” below, and you’ll get a new production repository with a pre-configured `latexmkrc` and `gitignore` file.
+
 2.  **Fetch final paper files.** The paper in question should be present in Janeway, in the “Typesetting Plugin” phase of the system. You should also have already been assigned as typesetter for the paper. This should allow you to see whatever the final files are that were accepted at the end of the process by the [[Executive Editor]] (whether DOCX, TeX, or something else, and possibly including figure files or other supplementary info).
 
     It’s of course possible that something might be missing at this stage. If that’s the case, let the [[Executive Editor]] know ASAP; it’s their responsibility to chase down those files at this stage.
