@@ -54,6 +54,7 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
 A few further notes about the bibliography list:
 
 - Entries by the same author should be sorted from earliest to most recent.
+- Only list one city (the first listed in the book itself) before a publisher.
 
 ### Example Entries
 
