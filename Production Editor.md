@@ -54,10 +54,10 @@ To typeset an article, follow (more or less) the following procedure:
 
     Note that when the authors return their comments on the proofs, if there have been changes to the abstract, these changes need to be incorporated in Janeway! Go to the Janeway page for the paper, click “Logs, Documents and More” in the top right, and then click “Edit Metadata” to change the abstract.
 
-9.  **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the Markdown document to DOCX:
+9.  **Finalize the document.** Create a “final” version of the Markdown and TeX documents, including the author’s changes, if any. Convert the TeX document to DOCX:
 
     ```sh
-    pandoc -f markdown -t docx final.md -o final.docx --standalone --number-sections
+    pandoc -f latex -t docx final.tex -o final.docx --standalone --metadata-file=metadata.yml --number-sections
     ```
 
     A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include:
@@ -66,9 +66,7 @@ To typeset an article, follow (more or less) the following procedure:
     2. the list of keywords
     3. extra text around the bibliography
    
-    Give the DOCX a quick check. This will be processed further by a contractor, so it does not need to be 100% perfect.
-
-    (**FIXME:** This needs manual verification that this produces decent/usable DOCX files; CHP needs to talk to Patrick about this.)
+    Give the rest of the DOCX a quick check as well. This will be processed further by a contractor, so it does not need to be 100% perfect. Note that we translate from TeX to DOCX explicitly – unfortunately, the DOCX converter in Pandoc cannot be customized enough to get all of our information included, and the ODT converter is not of high enough quality.
 
 10. **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
 
