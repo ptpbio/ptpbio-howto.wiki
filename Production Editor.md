@@ -154,7 +154,7 @@ Typesetting of our final journal article PDFs requires a fairly recent installat
 
 2. Install those files into your LaTeX tree. You will need to create a `texmf` directory (the directory which contains custom TeX files), at the location that is appropriate for your platform. (On Linux, this is often `~/texmf` or `~/.texmf`; on Mac OS X, this is often `~/Library/texmf`.) This is called, in TeX speak, `TEXMFHOME`.
 
-   Create the directory `TEXMFHOME/tex/latex/ptpbio`. Copy into that directory the `ptpb.cls` and `ptpbio-logo.png` into that directory, which will make them available to your TeX system. **NOTE:** Don’t forget to occasionally go update these files!
+   Create the directory `TEXMFHOME/tex/latex/ptpbio`. Copy the `ptpb.cls`, `ptpbio-logo.png`, `cc.pdf`, and `cc-by.pdf` files into that directory, which will make them available to your TeX system. **NOTE:** Don’t forget to occasionally go update these files!
 
 3. Install the PTPBio fonts in your system font directory. Note that XeLaTeX uses the fonts that your system has installed in the normal way, not any kind of special TeX fonts, so these fonts do not need to be installed under `TEXMFHOME`.
 
