@@ -76,75 +76,43 @@ Skip the next subsection and head to Final Steps.
 
     Note that when the authors return their comments on the proofs, if there have been changes to the title, abstract, or keywords, these changes need to be incorporated in Janeway! Go to the Janeway page for the paper, click “Logs, Documents and More” in the top right, and then click “Edit Metadata” to change the abstract.
 
-3.  **Finalize the document.** Create a “final” version of the TeX document, including the author’s requested changes, if any.
+3.  **Finalize the document.** Create a “final” version of the TeX document, including the author’s requested changes, if any. Build it as PDF and double-check that everything looks good.
 
-4.  **Convert to DOCX.** How we do this depends on the format of the bibliography, thanks to a difficulty with Pandoc conversion.
+4.  **Convert to ODT.** We now need to convert the document to ODT, so that it can be later converted to XML by the contractors that are hired by Michigan Press.
 
-    1.  If the bibliography of the paper was prepared (1) manually/from Word, or (2) via BibTeX/natbib, then you can straightforwardly convert the document from TeX to DOCX using Pandoc. Run:
+    1.  Copy the file to `todoc.tex` (or some other filename).
+    2.  Edit that file and add the `simple` class option to the `ptpb` document class.
+    3.  Build the PDF and make sure that it compiles. You should have a PDF that is output in nearly “default” LaTeX formatting.
+    4.  Run `make4ht --format odt todoc.tex` to produce an ODT file.
+    5.  `rm *.tmp`, since this sometimes generates huge amounts of temporary files.
 
-        ```sh
-        pandoc -f latex -t docx final.tex -o final.docx --standalone --metadata-file=metadata.yml --number-sections
-        ```
+6.  **Check the ODT file.** Open the ODT and make sure that everything actually converted. This is both a surprisingly good conversion and, occasionally, produces some very strange outputs. It’s worth taking ten minutes to see that things actually produced the document that we expect.
 
-    2.  If the bibliography was prepared with BibLaTeX, then this direct conversion will not work, because the BibLaTeX-generated bibliography is invisible to Pandoc. Instead:
+7.  **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
 
-        - Copy `final.tex` to `convert.tex`.
-        - In `convert.tex`, just under the `\documentclass` command, add `\usepackage{biblatex2bibitem}`.
-        - Head to the bottom of the document, and change `\printbibliography[heading=none]` to `\printbibitembibliography`.
-
-        Run `latexmk convert` and then open up `convert.pdf`. Head to the bottom of the file, and in the PDF you will see the bibliography, converted into a classic BibTeX-format bibliography that you can copy and paste out into a new TeX file. Create a new file, `docbib.tex`, containing:
-
-        ```tex
-        \documentclass{article}
-        \usepackage{hyperref}
-        \makeatletter
-        \renewcommand\@biblabel[1]{}
-        \makeatother
-        \begin{document}
-        \nocite{*}
-        
-        % paste the generated bibliography here
-        
-        \end{document}
-        ```
-
-        Finally, run
-
-        ```sh
-        htlatex docbib.tex
-        ```
-
-        which will produce `docbib.html`. Copy-paste the formatted bibliography from your browser directly into the DOCX file.
-
-5.  **Edit the DOCX.** A few tweaks will usually need to be made to this DOCX file. Places where there are often issues include:
-   
-    1. the footnote indicators for author affiliations
-    2. the list of keywords
-    3. extra text around the bibliography
-   
-    Give the rest of the DOCX a quick check as well, particularly if the author has used unusual mathematical constructs, which might need to be patched up in the equation editor (sigh). This will be processed further by a contractor, so it does not need to be 100% perfect.
-
-6.  **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
-
-    The clean DOCX version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final DOCX Version for XML” and upload the DOCX as a “Manuscript File.”
+    The ODT version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final ODT Version for XML” and upload the ODT as a “Manuscript File.”
 
     All source figure files should also be uploaded under the “Files for Typesetting” section. Make sure they are labeled something like “Figure N (final)” or similar, so that the press will be able to see them.
 
-7.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
+8.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
 
-8.  **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
+9.  **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
 
 ## Bibliography Generation
 
-### BibTeX
-
-If the author provided their bibliography as a `.bbl` file, or if they directly pasted the `thebibliography` environment into their source TeX document, then you can adapt the classic LaTeX package `natbib` to produce our bibliography format with a few lines of code that are located in `snippets/natbib.tex` in the production repository.
-
 ### BibLaTeX
 
-If you receive a `.bib` file and can regenerate the bibliography for the author, then there is a code snippet in the production repository (`snippets/biblatex.tex`) that can generate the house style using BibLaTeX (using `biblatex-chicago`). This is also available in the template by setting the `biblatex` YAML file variable (FIXME: this is currently untested, and I’m not sure how it works).
+If the author has used BibLaTeX, and/or if you have received the references for the article in an electronic format and you can convert them to `.bib`, then you should answer “yes” when `create-metadata` asks if you would like to use BibLaTeX. Configuration is largely automatic; for more information about citation commands, see [the documentation of the `biblatex-chicago` package.](http://mirrors.ctan.org/macros/latex/contrib/biblatex-contrib/biblatex-chicago/doc/biblatex-chicago.pdf)
 
-If the author provided their bibliography in the classic BibTeX format instead of BibLaTeX, you can use the [convertbibliography](https://github.com/twsh/Convertbibliography) script to convert it.
+If the author provided their bibliography in the classic BibTeX format instead of BibLaTeX (and errors are caused as a result), you can use the [convertbibliography](https://github.com/twsh/Convertbibliography) script to convert and clean it.
+
+### BibTeX
+
+If the author provided their bibliography as a `.bbl` file, or if they directly pasted the `thebibliography` environment into their source TeX document, then you should answer “yes” when `create-metadata` asks if you would like to use BibTeX. Configuration will be available in the template.
+
+### Manual
+
+If you answer “no” to both of those questions, then you will be given a place in which to copy/paste the basic bibliography, for instance as it was converted from a Word document.
 
 ## LaTeX Configuration
 
