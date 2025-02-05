@@ -25,7 +25,7 @@ The Executive Editor is responsible for everything that happens in Janeway and S
    
    If neither of these is the case (or after these checks are finished), it is the Executive Editor’s task (and not, notably, the job of the [[Production Editor]]) to perform basic copy-editing to the author’s manuscript file in order to bring it in line with house style. Edit the file, with a particular eye toward basic linguistic polish, typos, and anything else in the [[Copyediting]] document, and then upload it with a label indicating that it is the “Copyedited Version” or similar.
 
-5. **Start typesetting process.** When the source files have passed those two checks, advance the paper into the Typesetting phase. The Executive Editor should then “Claim” the paper by clicking on the appropriate button in the record for the paper in the Typesetting stage, then assign the [[Production Editor]] as the typesetter for the paper. This will give the [[Production Editor]] the ability to upload the final, typeset PDF files for each paper.
+5. **Start typesetting process.** When the source files have passed those two checks and been copyedited, advance the paper into the Typesetting phase. The Executive Editor should then “Claim” the paper by clicking on the appropriate button in the record for the paper in the Typesetting stage, then assign the [[Production Editor]] as the typesetter for the paper. This will give the [[Production Editor]] the ability to upload the final, typeset PDF files for each paper.
 
    At this point, it is also the Executive Editor’s obligation to send a blank copy of our author publication agreement to the corresponding author, and have that document returned signed. The Executive Editor should keep an archive of all those files.
 
