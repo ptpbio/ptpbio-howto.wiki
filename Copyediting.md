@@ -7,6 +7,13 @@ Here are a number of things that have been important at the copyediting stage, l
 - Always include an Oxford comma in lists.
 - Commas and periods should be inside quotation marks, unless it is *very* clear that the author is trying to make a distinction between “quoting a section of text” and “quotes to indicate reference to a term” (as is especially common in some parts of analytic philosophy).
 - In accordance with US English style, double quotation marks are primary; avoid single quotation marks except in cases of nested quotes, or if the author is using them stylistically to indicate reference to a term (again, as one sometimes finds in analytic philosophical works).
+- The title of the paper, as well as the titles of all sections, should be in title case.
+  - Title case means capitalizing the first and last words, and all other important words (nouns, pronouns, verbs, adjectives, and adverbs)
+  - Lowercase “the,” “a,” “an”, “and”, “but”, “for”, “or”, and “nor”.
+  - Lowercase all prepositions of fewer than five letters, except when they are used adjectivally or adverbially (“Look Up”, “Turn Down”, “The On Button”) or in a Latin phrase (“In Vitro”, “De Facto”).
+  - Lowercase the “to” in an infinitive (“Learn to Play Guitar”).
+  - Lowercase the word after a hyphenated prefix (“Mid-year Report”).
+  - You can use [Capitalize My Title](https://capitalizemytitle.com/style/chicago) for help, if needed.
 - Following Chicago style, do not use periods in upper-case abreviations (“US”, “NASA”), but do use periods if the abbreviation ends in a lowercase letter (“a.m.”, “Dr.”). There are exceptions to the latter rule, especially for units of measure where periods are never used (“kg”, “mph”).
 - Cardinal directions are capitalized when they refer to regions (“West Texas”, “South China”), but not when they are just used as directions (“north of Mexico”) or adjectives (“southern Europe”), with the exception of Southern California.
 
