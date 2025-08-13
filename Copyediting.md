@@ -22,7 +22,8 @@ Here are a number of things that have been important at the copyediting stage, l
 We do *not* have a strict policy about the following points; follow the author’s style:
 
 - The use (or not) of italics for emphasis.
-  - However, it should be noted that foreign language terms that would appear in a standard English dictionary (such as “ad hoc”, “per se”, “de facto”, “et al.”, “prima facie”, etc.).
+  - However, it should be noted that foreign language terms that would appear in a standard English dictionary (such as “ad hoc”, “per se”, “de facto”, “et al.”, “prima facie”, etc.) should *not* be in italics.
+  - Borderline cases are *a priori* and *a posteriori,* and *in vivo* and *in vitro.* These should remain italicized.
 
 ## Parenthetical Citations
 
