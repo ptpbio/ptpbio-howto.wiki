@@ -105,6 +105,8 @@ Skip the next subsection and head to Final Steps.
 
     All source figure files should also be uploaded under the “Files for Typesetting” section. Make sure they are labeled something like “Figure N (final)” or similar, so that the press will be able to see them.
 
+    Finally, the alt-text file, if the paper contains figures, should be uploaded here as well.
+
 8.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
 
 9.  **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
