@@ -30,7 +30,7 @@ We do *not* have a strict policy about the following points; follow the author�
 - There is no “p.” or “pp.” in parenthetical citations – directly use (Darwin 1859, 25–29).
 - Do not use ampersands in parenthetical citations (Earl and Deem 2004).
 - Citations to multiple works by the same author(s) are separated by commas – like (Darwin 1859, 1876) – unless both have page numbers – like (Darwin 1859, 40; 1876, 2).
-- References to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase.
+- References to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase. References to footnotes should use “n.” inside a parenthetical, or “footnote” in the text.
 - Note that “et al.” is spelled with a period, as “alia” is abbreviated.
 - The Chicago rules for printing number ranges are complex. If we just get close, that’s fine. But strictly speaking:
   - Under 100, use all digits.
