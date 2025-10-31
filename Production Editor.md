@@ -99,7 +99,7 @@ Skip the next subsection and head to Final Steps.
 
 6.  **Check the ODT file.** Open the ODT and make sure that everything actually converted. This is both a surprisingly good conversion and, occasionally, produces some very strange outputs. It’s worth taking ten minutes to see that things actually produced the document that we expect.
 
-7.  **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file indicates something like “Typeset PDF Version.”
+7.  **Upload the results.** Go back to the page in Janeway in the Typesetting Plugin for this article. The PDF version should be uploaded in the “Current Galleys” section, by clicking on the “Upload New Typeset File” button. Make sure the “Label” for this file reads “PDF”.
 
     The ODT version, on the other hand, needs to be uploaded into the “Files for Typesetting” section. This is a bit more complicated. You’ll need to go to the “Logs, Documents and More” button at the top right of the article page, and click on “Document Management.” Then, on that page, click on the “Upload File” button at the bottom. Give it the label of “Final ODT Version for XML” and upload the ODT as a “Manuscript File.”
 
@@ -107,9 +107,9 @@ Skip the next subsection and head to Final Steps.
 
     Finally, the alt-text file, if the paper contains figures, should be uploaded here as well.
 
-8.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
+8.  **Complete typesetting assignment.** Head back to your dashboard in Janeway and, under the “Typesetting Plugin” block, click on the pink button reading “You have N typesetting tasks.” Find the assignment for this article in the list, and mark the typesetting task as complete. This will send the paper back to the [[Executive Editor]].
 
-9.  **Contact the Executive Editor.** When an issue is finally done and ready to be shipped to the press, the [[Executive Editor]] will take back over.
+9.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
 
 ## Bibliography Generation
 
