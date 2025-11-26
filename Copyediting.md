@@ -30,7 +30,7 @@ We do *not* have a strict policy about the following points; follow the author�
 - There is no “p.” or “pp.” in parenthetical citations – directly use (Darwin 1859, 25–29).
 - Do not use ampersands in parenthetical citations (Earl and Deem 2004).
 - Citations to multiple works by the same author(s) are separated by commas – like (Darwin 1859, 1876) – unless both have page numbers – like (Darwin 1859, 40; 1876, 2).
-- References to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase. In the text, “figure” should be spelled out and lowercase. References to footnotes should use “n.” inside a parenthetical, or “footnote” in the text.
+- References to things that are not page numbers should use “chap.”, “sec.”, or “fig.”, lowercase in parenthetical citations. In the text, “chapter”, “section”, “figure”, etc. should be spelled out and lowercase. References to footnotes should use “n.” inside a parenthetical, or “footnote” in the text.
 - Note that “et al.” is spelled with a period, as “alia” is abbreviated.
 - The Chicago rules for printing number ranges are complex. If we just get close, that’s fine. But strictly speaking:
   - Under 100, use all digits.
@@ -58,6 +58,7 @@ The PTPBio house bibliography style is *almost* Chicago author-date style, with 
 - Do not use a horizontal rule or a series of dashes for repeated author names. Fully duplicate the author name every time it’s used.
 - Only the first author name in the author list is inverted. The rest come in “First Last” order.
 - There is *always* an Oxford comma in the list of authors, just before “and”, even if there are only two authors.
+- DOIs should be entered *as their full HTTPS URLs,* of the format <https://doi.org/X>. (Note that these *are* followed by a period.)
 - (See also the page-range rules above.)
 
 A few further notes about the bibliography list:
@@ -69,7 +70,7 @@ A few further notes about the bibliography list:
 
 - Journal Article:
     
-  Peck, Steven L. 2004. “Simulation as Experiment: A Philosophical Reassessment for Biological Modeling.” *Trends in Ecology and Evolution* 19 (10): 530–534.
+  Peck, Steven L. 2004. “Simulation as Experiment: A Philosophical Reassessment for Biological Modeling.” *Trends in Ecology and Evolution* 19 (10): 530–534. https://doi.org/10.1016/j.tree.2004.07.019.
 
 - Book:
     
@@ -77,7 +78,7 @@ A few further notes about the bibliography list:
 
 - Book Chapter:
     
-  Mitchell, Sandra. 2009. “Complexity and Explanation in the Social Sciences.” *In Philosophy of the Social Sciences: Philosophical Theory and Scientific Practice,* edited by Chrysostomos Mantzavinos, 130–145. Cambridge: Cambridge University Press.
+  Mitchell, Sandra. 2009. “Complexity and Explanation in the Social Sciences.” *In Philosophy of the Social Sciences: Philosophical Theory and Scientific Practice,* edited by Chrysostomos Mantzavinos, 130–145. Cambridge: Cambridge University Press. https://doi.org/10.1017/CBO9780511812880.012.
 
 - Online:
     
