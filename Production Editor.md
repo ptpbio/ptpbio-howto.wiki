@@ -107,7 +107,9 @@ Skip the next subsection and head to Final Steps.
 
     Finally, the alt-text file, if the paper contains figures, should be uploaded here as well.
 
-8.  **Complete typesetting assignment.** Head back to your dashboard in Janeway and, under the “Typesetting Plugin” block, click on the pink button reading “You have N typesetting tasks.” Find the assignment for this article in the list, and mark the typesetting task as complete. This will send the paper back to the [[Executive Editor]].
+8.  **Complete typesetting assignment.** Head back to your main dashboard in Janeway (the first option on the sidebar, not the link for the Typesetting Plugin). Once there, click on the pink button reading “You have N typesetting tasks.” Find the assignment for this article in the list, click on “View Assignment,” and then mark the typesetting task as complete by clicking on the blue “Complete Typesetting” button. This will send the paper back to the [[Executive Editor.]]
+
+    IMPORTANT: Do not click on the “Complete Typesetting” button in the Typesetting Plugin (under Actions), as this will move the article to the next phase instead of returning it to the Executive Editor, a step that only Michigan Press will complete.
 
 9.  **Archive the repository.** When the paper’s final versions are uploaded to Janeway and all typesetting work is done, head back to Github and archive the repository (Settings -> Archive this repository). Note that you should **not** delete the repository; if we ever need to issue corrections or retractions, it is important that we have the history of the typesetting process preserved.
 
