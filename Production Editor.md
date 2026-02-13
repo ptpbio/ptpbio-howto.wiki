@@ -86,7 +86,7 @@ Skip the next subsection and head to Final Steps.
     
     > University of Michigan Press requests that, for accessibility reasons, we provide alt-text – text which describes the content of the image for visually impaired readers – for every image that appears in the journal. When you return your proofs, please also provide a Word document containing this alt text for all of your paper’s figures. For more information about how to write this alt-text, visit Michigan’s [Describing Visual Resources](https://describingvisualresources.org/) website, or consult their [collection of sample alt-text descriptions.](https://press.umich.edu/content/download/136831/1887235/version/1/file/SampleTextualDescriptionsforIllustrativeMaterials-2019.pdf)
 
-    Note that when the authors return their comments on the proofs, if there have been changes to the title, abstract, or keywords, these changes need to be incorporated in Janeway! Go to the Janeway page for the paper, click “Logs, Documents and More” in the top right, and then click “Edit Metadata” to change the abstract.
+    Note that when the authors return their comments on the proofs, if there have been changes to the title, abstract, funding statement, generative AI statement, or keywords, these changes need to be incorporated in Janeway! Go to the Janeway page for the paper, click “Logs, Documents and More” in the top right, and then click “Edit Metadata” to change the abstract.
 
 3.  **Finalize the document.** Create a “final” version of the TeX document, including the author’s requested changes, if any. Build it as PDF and double-check that everything looks good.
 
