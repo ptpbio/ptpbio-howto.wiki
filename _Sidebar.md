@@ -9,5 +9,5 @@
   - [[Production Editor]]
   - [[Editorial Board]]
 - [[Copyediting]]
-- [[Uploading to PhilSci-Archive]]
+- [[Uploading to PhilSci‐Archive]]
 - [[Instructions for Reviewers]]
